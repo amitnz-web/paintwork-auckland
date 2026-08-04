@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en-NZ" data-site="paint">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paint quantity calculator — litres and tins, working shown</title>
+<meta name="description" content="How much paint a job needs: area minus openings, spreading rate, coats and a porosity allowance. Litres, total and real tin sizes. No email, arithmetic shown.">
+<link rel="canonical" href="https://paint.amit.marketing/tools/paint-quantity">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Paint quantity calculator — litres and tins, working shown">
+<meta property="og:description" content="How much paint a job needs: area minus openings, spreading rate, coats and a porosity allowance. Litres, total and real tin sizes. No email, arithmetic shown.">
+<meta property="og:url" content="https://paint.amit.marketing/tools/paint-quantity">
+<meta property="og:site_name" content="Paintwork Auckland">
+<meta property="og:locale" content="en_NZ">
+<meta property="og:image" content="https://paint.amit.marketing/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="geo.region" content="NZ-AUK">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+<meta name="theme-color" content="#F6F3EC">
+<script>document.documentElement.className+=' js'</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4888118018931508" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://paint.amit.marketing/#website","url":"https://paint.amit.marketing/","name":"Paintwork Auckland","description":"The Auckland house-painting reference: what a repaint actually costs, when the weather lets you paint, what your cladding needs, and the character-area rules that catch people out. Plus a filtered quote request.","inLanguage":"en-NZ","publisher":{"@id":"https://paint.amit.marketing/#org"}},{"@type":"Organization","@id":"https://paint.amit.marketing/#org","name":"Paintwork Auckland","url":"https://paint.amit.marketing/","areaServed":{"@type":"City","name":"Auckland","addressCountry":"NZ"},"founder":{"@id":"https://amit.marketing/#person"}},{"@type":"Person","@id":"https://amit.marketing/#person","name":"Amit Sharma","url":"https://amit.marketing/"},{"@type":"WebApplication","@id":"https://paint.amit.marketing/tools/paint-quantity#main","headline":"How much paint do I need?","description":"How much paint a job needs: area minus openings, spreading rate, coats and a porosity allowance. Litres, total and real tin sizes. No email, arithmetic shown.","url":"https://paint.amit.marketing/tools/paint-quantity","inLanguage":"en-NZ","dateModified":"2026-07-30","isPartOf":{"@id":"https://paint.amit.marketing/#website"},"publisher":{"@id":"https://paint.amit.marketing/#org"},"applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"NZD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Paintwork","item":"https://paint.amit.marketing/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://paint.amit.marketing/tools"},{"@type":"ListItem","position":3,"name":"Paint quantity","item":"https://paint.amit.marketing/tools/paint-quantity"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What spreading rate should I use?","acceptedAnswer":{"@type":"Answer","text":"Whatever the tin says, and then be a little pessimistic. Most waterborne architectural topcoats state somewhere between 10 and 14 m² per litre per coat on a smooth, sealed, non-porous surface. That number is a laboratory figure achieved on a test panel, and it is the best case. Real walls are not test panels: profile, texture, absorption, application method and the weather all cost you litres. This calculator defaults to 12 m²/L because it sits mid-range, and it lets you change it because your product is the authority, not us."}},{"@type":"Question","name":"Does spraying use more paint than brushing and rolling?","acceptedAnswer":{"@type":"Answer","text":"Generally yes, and sometimes a lot more. Airless spraying loses material to overspray and to the hose and pump at the start and end of each session, so 15% to 30% more product than a rolled equivalent is normal depending on the setup and the amount of masking. Spraying buys speed and a better finish on profiled or textured surfaces, not economy. If you are pricing a sprayed job, nudge the spreading rate down rather than adding a fudge factor at the end."}},{"@type":"Question","name":"Why does the first coat need extra paint on a bare surface?","acceptedAnswer":{"@type":"Answer","text":"Because a porous surface absorbs paint rather than holding it on the surface. Bare timber, new plaster and especially bare block drink the first coat — the stated spreading rate assumes a sealed substrate, and on open block the first coat can deliver less than half the nominal coverage. That is what the porosity allowance in this calculator is for, and it is applied to the first coat only, because the second coat is going onto a surface the first one sealed. On very porous surfaces the right answer is usually a purpose-made sealer or block filler rather than extra topcoat."}},{"@type":"Question","name":"Should I deduct windows and doors from the area?","acceptedAnswer":{"@type":"Answer","text":"Deduct them, but do not be greedy about it. Cutting in around an opening uses more paint per square metre than the open wall it replaces, and the reveals, sills and jambs around the opening are also being painted, often in a different product. The convention that works is to deduct the glazed area and the door leaf and ignore the frame. If the reveals are being painted in the wall colour, deduct nothing at all for them."}},{"@type":"Question","name":"How many coats do I actually need?","acceptedAnswer":{"@type":"Answer","text":"Two topcoats over an appropriate primer or sealer is the standard specification, and it is what almost every manufacturer’s warranty assumes. One topcoat over an existing sound coating of the same colour is sometimes defensible as maintenance and often looks fine on the day and thin within two years. Three is genuinely needed for a strong colour change, for deep or bright colours whose pigments have poor hiding power, and where the substrate has a lot of repair patching to bury."}},{"@type":"Question","name":"Why does the result round up to odd tin combinations?","acceptedAnswer":{"@type":"Answer","text":"Because you cannot buy 18.3 litres. This calculator assumes the standard New Zealand architectural range of 1, 4, 10 and 15 litre tins, and picks the combination that reaches your figure with the least surplus, then the fewest tins. Some product lines also come in 500 ml and 2 L, and some deep bases only come in certain sizes, so treat the tin list as a shopping guide rather than an instruction. One more thing: buy your topcoat for a whole elevation in one batch, or ask for the tins to be boxed together, because batch variation in a tinted colour is visible on a large flat wall."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EKQDSSETYS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EKQDSSETYS',{anonymize_ip:true});</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="fx-progress" aria-hidden="true"></div>
+<header class="netbar">
+  <div class="netbar-inner">
+    <a class="brand" href="/" aria-label="Paintwork Auckland — home">
+      <span class="brand-name">Paintwork</span>
+      <span class="brand-locale">Auckland</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav id="nav" aria-label="Primary">
+      <a href="/what-it-costs">Costs</a>
+      <a href="/paint-season-auckland">When to paint</a>
+      <a href="/cladding">By cladding</a>
+      <a href="/suburbs">Suburbs</a>
+      <a href="/guides">Guides</a>
+      <a class="btn btn-primary" href="/quote">Get a quote</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="wrap"><ol>
+    <li><a href="/">Paintwork</a></li><li><a href="/tools">Tools</a></li><li aria-current="page">Paint quantity</li>
+  </ol></div></nav>
+<section class="hero">
+      <div class="wrap grid">
+        <div class="col-7 reveal">
+          <p class="mono-label" style="color:var(--accent);margin:0 0 var(--s-3);">Calculator · Paint quantity</p>
+          <div class="drawdown drawdown-hero" aria-hidden="true"></div>
+          <h1>How much paint do I need?</h1>
+          <p class="lede">
+            Area, minus the openings, divided by the spreading rate, times the coats, plus an allowance for how
+            thirsty the surface is. That is the whole calculation, and it is shown line by line below so you can see
+            which assumption is doing the work. The spreading rate is almost always the one.
+          </p>
+        </div>
+        <div class="col-5 reveal-2"><figure class="plate">
+  <div class="plate-frame r-45" data-plate="PLATE 01" data-spec="Detail — 10 L tin of exterior acrylic open on a drop sheet beside a roller tray, technical label with spreading rate legible" role="img" aria-label="Reserved photograph: Detail — 10 L tin of exterior acrylic open on a drop sheet beside a roller tray, technical label with spreading rate legible"></div>
+  <div class="dim-line" aria-hidden="true"><span class="tick-l"></span><span class="tick-r"></span></div>
+  <div class="drawdown" aria-hidden="true"></div>
+  <div class="plate-meta">
+    <figcaption>The spreading rate is on the tin. It is a best case.</figcaption>
+    <p class="source-line">Photography commissioned — plate reserved · July 2026</p>
+  </div>
+</figure></div>
+      </div>
+    </section>
+<section class="section">
+  <div class="wrap reveal">
+    <header class="section-head fx-keel">
+      <p class="kicker">The calculator</p>
+      <h2 class="display">Enter what you can measure</h2>
+      <p class="intro">Total wall length means the run of wall you are painting — for a whole house, the perimeter. If you do not know it, <a href="/tools/exterior-surface-area">estimate the area first</a> and come back with a square-metre figure.</p>
+    </header>
+    <div class="grid">
+        <div class="col-7">
+          <form class="calc" id="pq" novalidate>
+            <noscript><p><strong>This calculator needs JavaScript.</strong> The arithmetic is: (wall length × height) − (openings × opening area) = net area. Net area × the texture uplift ÷ the spreading rate in m² per litre = litres for one coat. Add the porosity allowance to the first coat only, then multiply the remaining coats and add them together. A worked example is printed below the form.</p></noscript>
+            <div class="calc-grid">
+              <div class="field">
+  <label for="pq-len">Total wall length <span class="opt">(metres)</span></label>
+  <input id="pq-len" type="number" inputmode="decimal" value="40"
+    min="0" step="0.1"
+    autocomplete="off">
+  
+</div>
+              <div class="field">
+  <label for="pq-hgt">Wall height <span class="opt">(metres)</span></label>
+  <input id="pq-hgt" type="number" inputmode="decimal" value="2.4"
+    min="0" step="0.05"
+    autocomplete="off">
+  
+</div>
+              <div class="field">
+  <label for="pq-nopen">Number of openings</label>
+  <input id="pq-nopen" type="number" inputmode="decimal" value="8"
+    min="0" step="1"
+    autocomplete="off" aria-describedby="pq-nopen-note">
+  <p class="field-note" id="pq-nopen-note">Windows and doors you are <em>not</em> painting over.</p>
+</div>
+              <div class="field">
+  <label for="pq-oarea">Average opening area <span class="opt">(m² each)</span></label>
+  <input id="pq-oarea" type="number" inputmode="decimal" value="1.8"
+    min="0" step="0.1"
+    autocomplete="off" aria-describedby="pq-oarea-note">
+  <p class="field-note" id="pq-oarea-note">A typical villa double-hung is about 1.2 m²; a ranchslider about 4 m².</p>
+</div>
+              <div class="field">
+  <label for="pq-tex">Surface profile</label>
+  <select id="pq-tex" autocomplete="off" aria-describedby="pq-tex-note">
+    <option value="0">Smooth — flat sheet, plaster, flush board</option>
+    <option value="10" selected>Lightly profiled — bevel-back weatherboard, plank cladding (10%)</option>
+    <option value="25">Textured — texture coat, rough render, brick face (25%)</option>
+    <option value="45">Deeply profiled or open — rusticated boards, block, decorative masonry (45%)</option>
+  </select>
+  <p class="field-note" id="pq-tex-note">Applied to every coat — profile increases the real surface area.</p>
+</div>
+              <div class="field">
+  <label for="pq-sub">Substrate condition</label>
+  <select id="pq-sub" autocomplete="off" aria-describedby="pq-sub-note">
+    <option value="0" selected>Previously painted and sound — no extra allowance</option>
+    <option value="15">Previously painted, chalky or weathered — 15% extra on the first coat</option>
+    <option value="40">Bare timber, new plaster or previously unpainted — 40% extra on the first coat</option>
+    <option value="70">Bare concrete block or open-textured masonry — 70% extra on the first coat</option>
+  </select>
+  <p class="field-note" id="pq-sub-note">Applied to the first coat only, because the first coat seals it.</p>
+</div>
+              <div class="field">
+  <label for="pq-rate">Spreading rate <span class="opt">(m² per litre per coat)</span></label>
+  <input id="pq-rate" type="number" inputmode="decimal" value="12"
+    min="1" step="0.5"
+    autocomplete="off" aria-describedby="pq-rate-note">
+  <p class="field-note" id="pq-rate-note">From your product’s datasheet. Most exterior acrylics state 10–14. Spraying? Use a lower number.</p>
+</div>
+              <div class="field">
+  <label for="pq-coats">Number of topcoats</label>
+  <input id="pq-coats" type="number" inputmode="decimal" value="2"
+    min="1" max="5" step="1"
+    autocomplete="off">
+  
+</div>
+            </div>
+            <button class="btn btn-primary" type="submit">Calculate</button>
+            <div class="calc-out">
+  <span class="calc-out-value" data-out="value">—</span>
+  <span class="calc-out-label" data-out="label">total litres needed, before rounding to tins</span>
+  <span class="calc-out-label" data-out="tins"></span>
+</div>
+<div>
+  <p class="callout-h" style="margin-bottom:var(--s-2);">The working</p>
+  <div class="calc-working" data-out="working" role="status" aria-live="polite" aria-atomic="true"
+    aria-label="Calculation working for paint quantity"></div>
+</div>
+          </form>
+        </div>
+        <div class="col-5 stack-6">
+          <aside class="callout" data-tone="note">
+  <p class="callout-h">What this is, and what it is not</p>
+  <p>An estimator that shows its arithmetic, so you can check it and change the assumptions. It is not a quote, and it cannot see your house. Nothing you type is sent anywhere — the calculation runs in your browser, there is no email gate and there is no result held back.</p>
+</aside>
+          <aside class="callout" data-tone="note">
+  <p class="callout-h">The assumptions, stated</p>
+  <p><strong>Spreading rate</strong> defaults to 12 m²/L per coat, mid-range for waterborne exterior architectural coatings on a smooth sealed surface. It varies by product and by substrate, and the figure on the tin is a laboratory best case.</p><p><strong>Porosity allowance</strong> is applied to the first coat only. <strong>Profile uplift</strong> is applied to every coat, because a profiled board genuinely has more surface than its elevation area.</p><p><strong>Tin sizes</strong> assumed: 1 L, 4 L, 10 L, 15 L — the standard New Zealand architectural range. Some lines also offer 500 ml and 2 L.</p><p>Primer and sealer are <em>not</em> included. Price and buy those separately; their spreading rates differ and a sealer on bare block behaves nothing like a topcoat.</p>
+</aside>
+          <aside class="callout" data-tone="note">
+  <p class="callout-h">Buy a little more than the answer</p>
+  <p>Not much — 5% to 10%. You want enough left in a labelled tin for the touch-ups that follow any exterior job, and enough that you never have to re-tint a colour mid-wall. Batch variation in a tinted colour shows on a long flat elevation.</p>
+</aside>
+        </div>
+      </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap reveal">
+    <header class="section-head fx-keel">
+      <p class="kicker">Worked by hand</p>
+      <h2 class="display">The same calculation, on paper</h2>
+      <p class="intro">So the calculator is checkable even with scripting turned off. A single-storey weatherboard house, 40 m of wall at 2.4 m, eight openings averaging 1.8 m², previously painted and sound, two coats at 12 m²/L.</p>
+    </header>
+    <div class="grid">
+        <div class="col-6"><div class="prose">
+          <ol>
+            <li>Gross wall area: 40 × 2.4 = <strong>96.00 m²</strong></li>
+            <li>Openings: 8 × 1.8 = 14.40 m²</li>
+            <li>Net area: 96.00 − 14.40 = <strong>81.60 m²</strong></li>
+            <li>Profile uplift for bevel-back board, 10%: 81.60 × 1.10 = <strong>89.76 m²</strong></li>
+            <li>One coat: 89.76 ÷ 12 = <strong>7.48 L</strong></li>
+            <li>No porosity allowance on a sound painted surface, so both coats are the same:
+              7.48 × 2 = <strong>14.96 L</strong></li>
+            <li>Tins: 1 × 15 L = <strong>15 L</strong>, with 0.04 L to spare</li>
+          </ol>
+          <p>
+            Change one thing — bare timber instead of sound paint — and the first coat carries the 40% allowance:
+            10.47 + 7.48 = 17.95 L, which becomes 1 × 10 L + 2 × 4 L. One line of the calculation, three extra
+            litres.
+          </p>
+        </div></div>
+        <div class="col-6"><div class="prose">
+          <h3>Where this calculation goes wrong in real life</h3>
+          <ul>
+            <li><strong>The spreading rate was optimistic.</strong> The most common cause by a wide margin. The
+              datasheet number assumes a smooth sealed surface and a controlled film thickness.</li>
+            <li><strong>The wall length was measured on the plan, not the building.</strong> Bays, returns, recesses
+              and a garage wall you forgot all add up.</li>
+            <li><strong>Fascia, soffit, joinery, downpipes and the front door were not counted.</strong> They are
+              usually a different product in a different colour, and they are easy to leave out of the sums and
+              then buy in a panic.</li>
+            <li><strong>The colour change was underestimated.</strong> Going from dark to light, or into a strong
+              or bright colour, can need a third coat regardless of arithmetic.</li>
+            <li><strong>It was sprayed.</strong> Add 15% to 30%, or lower the spreading rate before you calculate.</li>
+          </ul>
+          <p>
+            And the honest caveat: getting the litres right tells you nothing about what the job costs. Product is a
+            minority of an exterior repaint; the labour of preparation is the majority.
+            <a href="/what-it-costs">Here is why this site will not give you a rate per square metre.</a>
+          </p>
+        </div></div>
+      </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap reveal">
+    <header class="section-head fx-keel">
+      
+      <h2 class="display">Questions people actually ask</h2>
+      
+    </header>
+    <div class="faq-list"><details><summary>What spreading rate should I use?</summary><div class="faq-a"><p>Whatever the tin says, and then be a little pessimistic. Most waterborne architectural topcoats state somewhere between 10 and 14 m² per litre per coat on a smooth, sealed, non-porous surface. That number is a laboratory figure achieved on a test panel, and it is the best case. Real walls are not test panels: profile, texture, absorption, application method and the weather all cost you litres. This calculator defaults to 12 m²/L because it sits mid-range, and it lets you change it because your product is the authority, not us.</p></div></details><details><summary>Does spraying use more paint than brushing and rolling?</summary><div class="faq-a"><p>Generally yes, and sometimes a lot more. Airless spraying loses material to overspray and to the hose and pump at the start and end of each session, so 15% to 30% more product than a rolled equivalent is normal depending on the setup and the amount of masking. Spraying buys speed and a better finish on profiled or textured surfaces, not economy. If you are pricing a sprayed job, nudge the spreading rate down rather than adding a fudge factor at the end.</p></div></details><details><summary>Why does the first coat need extra paint on a bare surface?</summary><div class="faq-a"><p>Because a porous surface absorbs paint rather than holding it on the surface. Bare timber, new plaster and especially bare block drink the first coat — the stated spreading rate assumes a sealed substrate, and on open block the first coat can deliver less than half the nominal coverage. That is what the porosity allowance in this calculator is for, and it is applied to the first coat only, because the second coat is going onto a surface the first one sealed. On very porous surfaces the right answer is usually a purpose-made sealer or block filler rather than extra topcoat.</p></div></details><details><summary>Should I deduct windows and doors from the area?</summary><div class="faq-a"><p>Deduct them, but do not be greedy about it. Cutting in around an opening uses more paint per square metre than the open wall it replaces, and the reveals, sills and jambs around the opening are also being painted, often in a different product. The convention that works is to deduct the glazed area and the door leaf and ignore the frame. If the reveals are being painted in the wall colour, deduct nothing at all for them.</p></div></details><details><summary>How many coats do I actually need?</summary><div class="faq-a"><p>Two topcoats over an appropriate primer or sealer is the standard specification, and it is what almost every manufacturer’s warranty assumes. One topcoat over an existing sound coating of the same colour is sometimes defensible as maintenance and often looks fine on the day and thin within two years. Three is genuinely needed for a strong colour change, for deep or bright colours whose pigments have poor hiding power, and where the substrate has a lot of repair patching to bury.</p></div></details><details><summary>Why does the result round up to odd tin combinations?</summary><div class="faq-a"><p>Because you cannot buy 18.3 litres. This calculator assumes the standard New Zealand architectural range of 1, 4, 10 and 15 litre tins, and picks the combination that reaches your figure with the least surplus, then the fewest tins. Some product lines also come in 500 ml and 2 L, and some deep bases only come in certain sizes, so treat the tin list as a shopping guide rather than an instruction. One more thing: buy your topcoat for a whole elevation in one batch, or ask for the tins to be boxed together, because batch variation in a tinted colour is visible on a large flat wall.</p></div></details></div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap reveal">
+    
+    <div class="prose">
+        <h3>Next</h3>
+        <p>
+          <a href="/tools/exterior-surface-area">Estimate the exterior area</a> if you do not have it yet, check
+          <a href="/cladding">what your substrate actually needs</a> before you choose a product, and see
+          <a href="/paint-season-auckland">how many days this month you can apply it</a>.
+        </p>
+      </div>
+  </div>
+</section>
+</main>
+<nav class="ringbar" aria-label="Related sites"><div class="wrap ringbar-in">
+  <span class="ringbar-h">Also by Amit Sharma</span>
+  <ul><li><a href="https://reno.amit.marketing/">Renovate Auckland</a></li><li><a href="https://scope.amit.marketing/">PropertyScope</a></li><li><a href="https://suburbs.amit.marketing/">SuburbIQ</a></li><li><a href="https://amit.marketing/">Amit Sharma</a></li></ul>
+</div></nav>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/" aria-label="Paintwork Auckland — home" style="max-width:max-content;">
+          <span class="brand-name">Paintwork</span>
+          <span class="brand-locale">Auckland</span>
+        </a>
+        <p style="max-width:42ch;margin-top:var(--s-4);">The Auckland repainting reference — costs, climate windows, cladding systems and character-area rules, with every figure dated and sourced.</p>
+      </div>
+      <div><h4>What it costs</h4><ul><li><a href="/what-it-costs">Auckland repaint costs</a></li><li><a href="/what-it-costs/exterior">Exterior repaint</a></li><li><a href="/what-it-costs/interior">Interior repaint</a></li><li><a href="/what-it-costs/roof">Roof painting</a></li></ul></div>
+      <div><h4>Before you paint</h4><ul><li><a href="/paint-season-auckland">When you can paint</a></li><li><a href="/cladding">Cladding &amp; systems</a></li><li><a href="/character-areas">Special Character Areas</a></li><li><a href="/tools">Calculators</a></li></ul></div>
+      <div><h4>Auckland</h4><ul><li><a href="/suburbs">All 246 suburbs</a></li><li><a href="/guides">Guides</a></li><li><a href="/sources">Sources &amp; method</a></li><li><a href="/credits">Photo credits</a></li><li><a href="/about">Why this site exists</a></li></ul></div>
+      <div><h4>Renovating too?</h4><ul><li><a href="https://reno.amit.marketing/">Renovate Auckland</a></li><li><a href="https://scope.amit.marketing/">PropertyScope — zoning</a></li><li><a href="https://suburbs.amit.marketing/">SuburbIQ — rents</a></li></ul></div>
+    </div>
+    <div class="disclosure" style="margin-block:var(--s-7) 0;">
+      <p>Paintwork Auckland is an independent information site about house painting in Auckland. Figures on this site are ranges drawn from the dated public sources listed on the sources page, not quotes — your price depends on your building, its condition and access. We are not a licensed building practitioner and nothing here is a substitute for a site inspection or, where the work is restricted building work, advice from a licensed practitioner.</p>
+    </div>
+    <div class="footer-studio">
+      <span>Published by <a href="https://amit.marketing/">Amit Sharma</a> · Updated 2026-07-30</span>
+      <span><a href="/sources">Sources &amp; method</a> · <a href="/privacy">Privacy</a> · Tāmaki Makaurau, Aotearoa New Zealand</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var f = document.getElementById('pq');
+  if (!f) return;
+  var $ = function(id){ return document.getElementById(id); };
+  var out = f.querySelector('[data-out="value"]');
+  var lab = f.querySelector('[data-out="label"]');
+  var tinEl = f.querySelector('[data-out="tins"]');
+  var work = f.querySelector('[data-out="working"]');
+
+  var TINS = [15, 10, 4, 1];
+
+  /* Fewest surplus litres, then fewest tins. 1 L is in the range, so an exact
+     integer target is always reachable and the surplus is the rounding only. */
+  function tinPlan(litres){
+    var target = Math.max(1, Math.ceil(litres));
+    var dp = new Array(target + 1).fill(null);
+    dp[0] = { n: 0, use: [] };
+    for (var v = 1; v <= target; v++) {
+      for (var i = 0; i < TINS.length; i++) {
+        var s = TINS[i];
+        if (s > v || !dp[v - s]) continue;
+        var cand = { n: dp[v - s].n + 1, use: dp[v - s].use.concat([s]) };
+        if (!dp[v] || cand.n < dp[v].n) dp[v] = cand;
+      }
+    }
+    if (!dp[target]) return null;
+    var counts = {};
+    dp[target].use.forEach(function(s){ counts[s] = (counts[s] || 0) + 1; });
+    var parts = TINS.filter(function(s){ return counts[s]; })
+      .map(function(s){ return counts[s] + ' \u00d7 ' + s + ' L'; });
+    return { total: target, text: parts.join(' + ') };
+  }
+
+  function n(id, fallback){
+    var v = parseFloat($(id).value);
+    return isFinite(v) && v >= 0 ? v : fallback;
+  }
+
+  function row(k, v){
+    return '<span><b>' + k + '</b> &nbsp; ' + v + '</span>';
+  }
+
+  function calc(){
+    var len = n('pq-len', 0), hgt = n('pq-hgt', 0);
+    var nop = Math.max(0, Math.round(n('pq-nopen', 0)));
+    var oar = n('pq-oarea', 0);
+    var tex = parseFloat($('pq-tex').value) || 0;
+    var sub = parseFloat($('pq-sub').value) || 0;
+    var rate = n('pq-rate', 0);
+    var coats = Math.max(1, Math.round(n('pq-coats', 1)));
+
+    var lines = [];
+    var gross = len * hgt;
+    lines.push(row('Gross wall area', len.toFixed(1) + ' m \u00d7 ' + hgt.toFixed(2) + ' m = ' + gross.toFixed(2) + ' m\u00b2'));
+
+    var openArea = nop * oar;
+    lines.push(row('Openings deducted', nop + ' \u00d7 ' + oar.toFixed(2) + ' m\u00b2 = \u2212' + openArea.toFixed(2) + ' m\u00b2'));
+
+    var net = Math.max(0, gross - openArea);
+    lines.push(row('Net paintable area', net.toFixed(2) + ' m\u00b2'));
+
+    var eff = net * (1 + tex / 100);
+    lines.push(row('Profile uplift', '\u00d7 ' + (1 + tex / 100).toFixed(2) + ' (' + tex + '%) = ' + eff.toFixed(2) + ' m\u00b2 effective'));
+
+    if (!(rate > 0) || !(eff > 0)) {
+      out.textContent = '—';
+      lab.textContent = 'Enter a wall length, a height and a spreading rate above 0.';
+      tinEl.textContent = '';
+      work.innerHTML = row('Waiting', 'a spreading rate and an area greater than zero are both required.');
+      return;
+    }
+
+    lines.push(row('Spreading rate', rate.toFixed(1) + ' m\u00b2 per litre per coat (your assumption)'));
+
+    var perCoat = eff / rate;
+    var first = perCoat * (1 + sub / 100);
+    lines.push(row('Coat 1', eff.toFixed(2) + ' \u00f7 ' + rate.toFixed(1) +
+      (sub ? ' \u00d7 ' + (1 + sub / 100).toFixed(2) + ' (porosity ' + sub + '%)' : '') +
+      ' = ' + first.toFixed(2) + ' L'));
+
+    var rest = perCoat * (coats - 1);
+    if (coats > 1) {
+      lines.push(row('Coats 2\u2013' + coats, perCoat.toFixed(2) + ' L each \u00d7 ' + (coats - 1) + ' = ' + rest.toFixed(2) + ' L'));
+    }
+
+    var total = first + rest;
+    lines.push(row('Total', total.toFixed(2) + ' L of topcoat'));
+
+    var plan = tinPlan(total);
+    if (plan) {
+      lines.push(row('Tins', plan.text + ' = ' + plan.total + ' L (surplus ' + (plan.total - total).toFixed(2) + ' L)'));
+    }
+    lines.push(row('Not included', 'primer or sealer, and fascia, soffit and joinery if they are a different product.'));
+
+    out.textContent = total.toFixed(1) + ' L';
+    lab.textContent = 'of topcoat for ' + coats + ' coat' + (coats === 1 ? '' : 's') + ' over ' + net.toFixed(1) + ' m\u00b2 of wall.';
+    tinEl.innerHTML = plan ? '<strong>Buy:</strong> ' + plan.text + ' \u2014 ' + plan.total + ' L' : '';
+    work.innerHTML = lines.join('');
+  }
+
+  f.addEventListener('submit', function(e){ e.preventDefault(); calc(); });
+  f.addEventListener('input', calc);
+  f.addEventListener('change', calc);
+  calc();
+})();
+</script>
+<script>
+(function(){
+  var t=document.querySelector('.nav-toggle'), n=document.getElementById('nav');
+  if(t&&n) t.addEventListener('click',function(){
+    var open=n.toggleAttribute('data-open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });
+})();
+</script>
+</body>
+</html>

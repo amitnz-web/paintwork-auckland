@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en-NZ" data-site="paint">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landlord repaint calculator — payback on an Auckland rental</title>
+<meta name="description" content="What would a repaint have to return to pay for itself? Real median rent for 246 Auckland suburbs, against a cost, a rent change and a vacancy saving.">
+<link rel="canonical" href="https://paint.amit.marketing/tools/landlord-repaint-return">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Landlord repaint calculator — payback on an Auckland rental">
+<meta property="og:description" content="What would a repaint have to return to pay for itself? Real median rent for 246 Auckland suburbs, against a cost, a rent change and a vacancy saving.">
+<meta property="og:url" content="https://paint.amit.marketing/tools/landlord-repaint-return">
+<meta property="og:site_name" content="Paintwork Auckland">
+<meta property="og:locale" content="en_NZ">
+<meta property="og:image" content="https://paint.amit.marketing/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="geo.region" content="NZ-AUK">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+<meta name="theme-color" content="#F6F3EC">
+<script>document.documentElement.className+=' js'</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4888118018931508" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://paint.amit.marketing/#website","url":"https://paint.amit.marketing/","name":"Paintwork Auckland","description":"The Auckland house-painting reference: what a repaint actually costs, when the weather lets you paint, what your cladding needs, and the character-area rules that catch people out. Plus a filtered quote request.","inLanguage":"en-NZ","publisher":{"@id":"https://paint.amit.marketing/#org"}},{"@type":"Organization","@id":"https://paint.amit.marketing/#org","name":"Paintwork Auckland","url":"https://paint.amit.marketing/","areaServed":{"@type":"City","name":"Auckland","addressCountry":"NZ"},"founder":{"@id":"https://amit.marketing/#person"}},{"@type":"Person","@id":"https://amit.marketing/#person","name":"Amit Sharma","url":"https://amit.marketing/"},{"@type":"WebApplication","@id":"https://paint.amit.marketing/tools/landlord-repaint-return#main","headline":"What would a repaint have to return to pay for itself?","description":"What would a repaint have to return to pay for itself? Real median rent for 246 Auckland suburbs, against a cost, a rent change and a vacancy saving.","url":"https://paint.amit.marketing/tools/landlord-repaint-return","inLanguage":"en-NZ","dateModified":"2026-07-30","isPartOf":{"@id":"https://paint.amit.marketing/#website"},"publisher":{"@id":"https://paint.amit.marketing/#org"},"applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"NZD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Paintwork","item":"https://paint.amit.marketing/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://paint.amit.marketing/tools"},{"@type":"ListItem","position":3,"name":"Landlord repaint return","item":"https://paint.amit.marketing/tools/landlord-repaint-return"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Will repainting let me raise the rent?","acceptedAnswer":{"@type":"Answer","text":"Maybe, and this calculator deliberately refuses to assume it. There is no New Zealand dataset that measures the rent effect of a repaint — MBIE publishes what tenancies actually rent for, not what caused those rents — so any tool that tells you a repaint adds a specific dollar figure has invented it. What rent a property achieves is set by the market at the time it is listed, by its bedroom count, its condition overall, its location and how it compares with what else is available that week. A tired interior can certainly cost you rent and cost you tenants. That is not the same as a fresh one adding a fixed premium."}},{"@type":"Question","name":"So what is this calculator actually for?","acceptedAnswer":{"@type":"Answer","text":"Reversing the question. Instead of telling you what a repaint returns, it tells you what a repaint would have to return to pay for itself, and how long that takes. That is a number you can test against your own knowledge of the property and against what comparable listings are achieving. If the break-even rent rise is $12 a week, the case is easy. If it is $95 a week, you have your answer without needing anyone’s opinion."}},{"@type":"Question","name":"Where does the median rent come from?","acceptedAnswer":{"@type":"Answer","text":"MBIE (Tenancy Services) rental bond data, for Q1 2026. It is derived from bonds actually lodged with Tenancy Services, so it reflects real tenancies rather than asking prices. Two things to keep in mind: it is a median across all dwelling types and bedroom counts in that suburb, so a three-bedroom house and a one-bedroom unit are in the same figure; and suburbs with a small number of bonds have a noisy median. The bond count is shown next to the figure so you can judge that for yourself."}},{"@type":"Question","name":"How should I think about the vacancy saving?","acceptedAnswer":{"@type":"Answer","text":"It is usually the more defensible half of the case. An empty week costs a full week’s rent and it is a real, immediate, measurable loss — where a rent increase is a hypothesis. If a property is genuinely showing poorly and sitting on the market, presentation work that shortens the vacancy pays for itself in a way that is easy to verify. Be conservative about how many weeks you claim, though: if the property let in three days last time, the honest number of weeks avoided is zero."}},{"@type":"Question","name":"Should I include the repaint as a tax deduction?","acceptedAnswer":{"@type":"Answer","text":"This calculator deliberately ignores tax, because the treatment depends on facts we cannot see: whether the work is repairs and maintenance or a capital improvement, whether it was done at the time of acquisition, how the property is owned and what your position is. The distinction between deductible maintenance and capitalised improvement is a real one with real consequences, and it is a question for your accountant and for Inland Revenue’s guidance — not for a web page, and certainly not for a painter."}},{"@type":"Question","name":"Is there a case for repainting that is not about rent at all?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it is often the stronger one. Exterior paint is the building’s weather protection: on timber it is what stops water getting into the boards, and deferring it turns a repaint into a repaint plus carpentry. Nationally, 40% of houses were found to have deteriorating exterior paintwork, and letting a rental get to that point is the expensive option even if the rent never moves. There is also the healthy homes and general condition obligation on the landlord, which is about the state of the property rather than its rent."}},{"@type":"Question","name":"Why is there no cost estimate for the repaint itself?","acceptedAnswer":{"@type":"Answer","text":"Because there is no official New Zealand dataset for what a trade costs, so we would be inventing it. You have to put in your own figure — ideally from a real quote. The full explanation of that gap is here , and the quantity calculator at least lets you check whether the product allowance in a quote is plausible."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EKQDSSETYS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EKQDSSETYS',{anonymize_ip:true});</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="fx-progress" aria-hidden="true"></div>
+<header class="netbar">
+  <div class="netbar-inner">
+    <a class="brand" href="/" aria-label="Paintwork Auckland — home">
+      <span class="brand-name">Paintwork</span>
+      <span class="brand-locale">Auckland</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav id="nav" aria-label="Primary">
+      <a href="/what-it-costs">Costs</a>
+      <a href="/paint-season-auckland">When to paint</a>
+      <a href="/cladding">By cladding</a>
+      <a href="/suburbs">Suburbs</a>
+      <a href="/guides">Guides</a>
+      <a class="btn btn-primary" href="/quote">Get a quote</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="wrap"><ol>
+    <li><a href="/">Paintwork</a></li><li><a href="/tools">Tools</a></li><li aria-current="page">Landlord repaint return</li>
+  </ol></div></nav>
+<section class="hero">
+      <div class="wrap grid">
+        <div class="col-7 reveal">
+          <p class="mono-label" style="color:var(--accent);margin:0 0 var(--s-3);">Calculator · For landlords</p>
+          <div class="drawdown drawdown-hero" aria-hidden="true"></div>
+          <h1>What would a repaint have to return to pay for itself?</h1>
+          <p class="lede">
+            Not "how much rent will a repaint add" — nobody can honestly tell you that, and no New Zealand dataset
+            measures it. This runs the question the other way round: given a real median rent for your suburb and a
+            cost you supply, what rent change and what vacancy saving would be needed, and how long is the payback.
+            You can then judge whether those numbers are realistic for your property.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#calc">Run the numbers</a>
+            <a class="link-draw" href="#honest">Read the honest caveat first</a>
+          </div>
+        </div>
+        <div class="col-5 reveal-2"><figure class="plate">
+  <div class="plate-frame r-45" data-plate="PLATE 01" data-spec="Interior — empty Auckland rental lounge mid-repaint, one wall cut in, drop sheets down, afternoon light through bare windows" role="img" aria-label="Reserved photograph: Interior — empty Auckland rental lounge mid-repaint, one wall cut in, drop sheets down, afternoon light through bare windows"></div>
+  <div class="dim-line" aria-hidden="true"><span class="tick-l"></span><span class="tick-r"></span></div>
+  <div class="drawdown" aria-hidden="true"></div>
+  <div class="plate-meta">
+    <figcaption>An empty week costs a full week’s rent. That is the measurable half.</figcaption>
+    <p class="source-line">Photography commissioned — plate reserved · July 2026</p>
+  </div>
+</figure></div>
+      </div>
+    </section>
+<section class="section" id="calc">
+  <div class="wrap reveal">
+    <header class="section-head fx-keel">
+      <p class="kicker">The calculator</p>
+      <h2 class="display">Pick a suburb, then state what you actually expect</h2>
+      <p class="intro">Median weekly rent is real: MBIE (Tenancy Services) rental bond data, Q1 2026. The rent change and the vacancy saving are yours to choose — they are hypotheses, not data, and the calculator labels them that way.</p>
+    </header>
+    <div class="grid">
+        <div class="col-7">
+          <form class="calc" id="lr" novalidate data-suburbs='{"albany":[715,102,623,804,"https://suburbs.amit.marketing/suburbs/albany","Albany"],"albany-heights":[650,45,485,770,"https://suburbs.amit.marketing/suburbs/albany-heights","Albany Heights"],"alfriston":[450,24,380,714,"https://suburbs.amit.marketing/suburbs/alfriston","Alfriston"],"anselmi-ridge":[640,15,620,701,"https://suburbs.amit.marketing/suburbs/anselmi-ridge","Anselmi Ridge"],"anzac-avenue":[500,195,420,590,"https://suburbs.amit.marketing/suburbs/anzac-avenue","Anzac Avenue"],"aorere":[618,60,492,695,"https://suburbs.amit.marketing/suburbs/aorere","Aorere"],"auckland-university":[466,648,442,495,"https://suburbs.amit.marketing/suburbs/auckland-university","Auckland-University"],"avondale":[636,189,547,713,"https://suburbs.amit.marketing/suburbs/avondale","Avondale"],"avondale-rosebank":[665,21,570,730,"https://suburbs.amit.marketing/suburbs/avondale-rosebank","Avondale Rosebank"],"awaruku":[780,30,500,920,"https://suburbs.amit.marketing/suburbs/awaruku","Awaruku"],"balmoral":[638,33,504,838,"https://suburbs.amit.marketing/suburbs/balmoral","Balmoral"],"baverstock":[830,15,780,925,"https://suburbs.amit.marketing/suburbs/baverstock","Baverstock"],"bayview":[665,57,606,712,"https://suburbs.amit.marketing/suburbs/bayview","Bayview"],"beach-haven":[661,69,610,738,"https://suburbs.amit.marketing/suburbs/beach-haven","Beach Haven"],"belmont":[830,24,580,950,"https://suburbs.amit.marketing/suburbs/belmont","Belmont"],"birkdale":[667,75,619,730,"https://suburbs.amit.marketing/suburbs/birkdale","Birkdale"],"birkenhead":[717,81,608,877,"https://suburbs.amit.marketing/suburbs/birkenhead","Birkenhead"],"blockhouse-bay":[694,93,603,784,"https://suburbs.amit.marketing/suburbs/blockhouse-bay","Blockhouse Bay"],"botany":[818,39,769,907,"https://suburbs.amit.marketing/suburbs/botany","Botany"],"botany-downs":[744,39,686,791,"https://suburbs.amit.marketing/suburbs/botany-downs","Botany Downs"],"browns-bay":[753,84,683,830,"https://suburbs.amit.marketing/suburbs/browns-bay","Browns Bay"],"bucklands-beach":[746,87,647,857,"https://suburbs.amit.marketing/suburbs/bucklands-beach","Bucklands Beach"],"burbank":[688,30,634,750,"https://suburbs.amit.marketing/suburbs/burbank","Burbank"],"campbells-bay":[955,15,738,1150,"https://suburbs.amit.marketing/suburbs/campbells-bay","Campbells Bay"],"cape-hill":[735,15,678,763,"https://suburbs.amit.marketing/suburbs/cape-hill","Cape Hill"],"castor-bay":[920,27,736,1100,"https://suburbs.amit.marketing/suburbs/castor-bay","Castor Bay"],"chapel-downs":[720,24,650,750,"https://suburbs.amit.marketing/suburbs/chapel-downs","Chapel Downs"],"clendon-park":[641,39,599,698,"https://suburbs.amit.marketing/suburbs/clendon-park","Clendon Park"],"clover-park":[668,33,631,704,"https://suburbs.amit.marketing/suburbs/clover-park","Clover Park"],"cloverlea":[625,15,530,698,"https://suburbs.amit.marketing/suburbs/cloverlea","Cloverlea"],"conifer-grove":[686,39,613,766,"https://suburbs.amit.marketing/suburbs/conifer-grove","Conifer Grove"],"dairy-flat":[820,48,746,891,"https://suburbs.amit.marketing/suburbs/dairy-flat","Dairy Flat"],"dannemora":[861,42,819,944,"https://suburbs.amit.marketing/suburbs/dannemora","Dannemora"],"devonport":[695,27,555,889,"https://suburbs.amit.marketing/suburbs/devonport","Devonport"],"dingwall":[655,24,580,700,"https://suburbs.amit.marketing/suburbs/dingwall","Dingwall"],"donegal-park":[620,24,580,810,"https://suburbs.amit.marketing/suburbs/donegal-park","Donegal Park"],"drury":[700,45,643,763,"https://suburbs.amit.marketing/suburbs/drury","Drury"],"drury-rural":[725,21,643,938,"https://suburbs.amit.marketing/suburbs/drury-rural","Drury Rural"],"eden-park":[730,18,600,800,"https://suburbs.amit.marketing/suburbs/eden-park","Eden Park"],"eden-terrace":[590,180,445,698,"https://suburbs.amit.marketing/suburbs/eden-terrace","Eden Terrace"],"eden-valley":[528,39,480,750,"https://suburbs.amit.marketing/suburbs/eden-valley","Eden Valley"],"ellerslie":[697,165,581,827,"https://suburbs.amit.marketing/suburbs/ellerslie","Ellerslie"],"epsom":[508,129,426,832,"https://suburbs.amit.marketing/suburbs/epsom","Epsom"],"epsom-central-north":[838,45,614,1100,"https://suburbs.amit.marketing/suburbs/epsom-central-north","Epsom Central-North"],"epsom-central-south":[813,33,603,1065,"https://suburbs.amit.marketing/suburbs/epsom-central-south","Epsom Central-South"],"fairview-heights":[873,27,625,990,"https://suburbs.amit.marketing/suburbs/fairview-heights","Fairview Heights"],"farm-cove":[825,24,666,900,"https://suburbs.amit.marketing/suburbs/farm-cove","Farm Cove"],"favona":[621,51,584,707,"https://suburbs.amit.marketing/suburbs/favona","Favona"],"ferguson":[635,24,590,689,"https://suburbs.amit.marketing/suburbs/ferguson","Ferguson"],"forrest-hill":[754,102,670,878,"https://suburbs.amit.marketing/suburbs/forrest-hill","Forrest Hill"],"freemans-bay":[750,63,620,1063,"https://suburbs.amit.marketing/suburbs/freemans-bay","Freemans Bay"],"fruitvale":[625,27,583,769,"https://suburbs.amit.marketing/suburbs/fruitvale","Fruitvale"],"glamorgan":[715,27,575,823,"https://suburbs.amit.marketing/suburbs/glamorgan","Glamorgan"],"glen-eden":[604,108,566,641,"https://suburbs.amit.marketing/suburbs/glen-eden","Glen Eden"],"glen-eden-rosier":[650,27,580,678,"https://suburbs.amit.marketing/suburbs/glen-eden-rosier","Glen Eden Rosier"],"glen-eden-woodglen":[630,45,558,673,"https://suburbs.amit.marketing/suburbs/glen-eden-woodglen","Glen Eden Woodglen"],"glen-innes":[678,75,550,740,"https://suburbs.amit.marketing/suburbs/glen-innes","Glen Innes"],"glen-innes-east-wai-o-taiki-bay":[680,36,555,850,"https://suburbs.amit.marketing/suburbs/glen-innes-east-wai-o-taiki-bay","Glen Innes East-Wai O Taiki Bay"],"glenavon":[650,18,535,700,"https://suburbs.amit.marketing/suburbs/glenavon","Glenavon"],"glendene":[647,45,590,711,"https://suburbs.amit.marketing/suburbs/glendene","Glendene"],"glendowie":[967,48,766,1299,"https://suburbs.amit.marketing/suburbs/glendowie","Glendowie"],"glenfield":[680,135,585,752,"https://suburbs.amit.marketing/suburbs/glenfield","Glenfield"],"goodwood-heights":[700,24,628,828,"https://suburbs.amit.marketing/suburbs/goodwood-heights","Goodwood Heights"],"grafton":[295,111,295,325,"https://suburbs.amit.marketing/suburbs/grafton","Grafton"],"grange":[665,15,175,701,"https://suburbs.amit.marketing/suburbs/grange","Grange"],"greenhithe":[833,48,615,1128,"https://suburbs.amit.marketing/suburbs/greenhithe","Greenhithe"],"greenlane":[772,90,658,1025,"https://suburbs.amit.marketing/suburbs/greenlane","Greenlane"],"grey-lynn":[726,174,589,921,"https://suburbs.amit.marketing/suburbs/grey-lynn","Grey Lynn"],"gulf-harbour":[786,39,681,853,"https://suburbs.amit.marketing/suburbs/gulf-harbour","Gulf Harbour"],"half-moon-bay":[711,63,665,771,"https://suburbs.amit.marketing/suburbs/half-moon-bay","Half Moon Bay"],"hamilton-estate":[550,15,508,580,"https://suburbs.amit.marketing/suburbs/hamilton-estate","Hamilton Estate"],"harania":[633,36,579,703,"https://suburbs.amit.marketing/suburbs/harania","Harania"],"hauraki":[750,39,633,950,"https://suburbs.amit.marketing/suburbs/hauraki","Hauraki"],"helensville":[630,18,523,650,"https://suburbs.amit.marketing/suburbs/helensville","Helensville"],"henderson":[572,162,329,642,"https://suburbs.amit.marketing/suburbs/henderson","Henderson"],"henderson-larnoch":[645,33,581,671,"https://suburbs.amit.marketing/suburbs/henderson-larnoch","Henderson Larnoch"],"henderson-lincoln":[632,60,566,681,"https://suburbs.amit.marketing/suburbs/henderson-lincoln","Henderson Lincoln"],"herne-bay":[755,39,599,956,"https://suburbs.amit.marketing/suburbs/herne-bay","Herne Bay"],"highland-park":[670,36,600,780,"https://suburbs.amit.marketing/suburbs/highland-park","Highland Park"],"hillcrest":[687,117,615,762,"https://suburbs.amit.marketing/suburbs/hillcrest","Hillcrest"],"hillpark":[677,33,569,754,"https://suburbs.amit.marketing/suburbs/hillpark","Hillpark"],"hillsborough":[730,90,597,872,"https://suburbs.amit.marketing/suburbs/hillsborough","Hillsborough"],"hilltop":[745,27,635,853,"https://suburbs.amit.marketing/suburbs/hilltop","Hilltop"],"hingaia":[900,15,821,1088,"https://suburbs.amit.marketing/suburbs/hingaia","Hingaia"],"hobson-ridge":[468,549,403,573,"https://suburbs.amit.marketing/suburbs/hobson-ridge","Hobson Ridge"],"hobsonville-point":[670,165,620,780,"https://suburbs.amit.marketing/suburbs/hobsonville-point","Hobsonville Point"],"homai":[633,72,563,681,"https://suburbs.amit.marketing/suburbs/homai","Homai"],"howick":[677,120,594,769,"https://suburbs.amit.marketing/suburbs/howick","Howick"],"huntington-park":[660,18,620,745,"https://suburbs.amit.marketing/suburbs/huntington-park","Huntington Park"],"karaka-lakes":[820,42,750,895,"https://suburbs.amit.marketing/suburbs/karaka-lakes","Karaka Lakes"],"karangahape":[525,99,420,680,"https://suburbs.amit.marketing/suburbs/karangahape","Karangahape"],"kelston":[619,45,486,678,"https://suburbs.amit.marketing/suburbs/kelston","Kelston"],"kingseat-karaka":[750,15,630,795,"https://suburbs.amit.marketing/suburbs/kingseat-karaka","Kingseat-Karaka"],"kingsland":[665,72,486,800,"https://suburbs.amit.marketing/suburbs/kingsland","Kingsland"],"kohimarama":[850,33,606,1071,"https://suburbs.amit.marketing/suburbs/kohimarama","Kohimarama"],"konini":[665,15,605,775,"https://suburbs.amit.marketing/suburbs/konini","Konini"],"kumeu-rural":[650,24,581,829,"https://suburbs.amit.marketing/suburbs/kumeu-rural","Kumeu Rural"],"kumeu-huapai":[760,39,600,860,"https://suburbs.amit.marketing/suburbs/kumeu-huapai","Kumeu-Huapai"],"leabank":[630,48,499,723,"https://suburbs.amit.marketing/suburbs/leabank","Leabank"],"long-bay":[840,30,680,920,"https://suburbs.amit.marketing/suburbs/long-bay","Long Bay"],"lynfield":[656,57,605,730,"https://suburbs.amit.marketing/suburbs/lynfield","Lynfield"],"mairangi-bay":[797,36,713,881,"https://suburbs.amit.marketing/suburbs/mairangi-bay","Mairangi Bay"],"mangere":[662,81,600,735,"https://suburbs.amit.marketing/suburbs/mangere","Mangere"],"mangere-bridge":[695,30,600,750,"https://suburbs.amit.marketing/suburbs/mangere-bridge","Mangere Bridge"],"mangere-mascot":[580,27,480,685,"https://suburbs.amit.marketing/suburbs/mangere-mascot","Mangere Mascot"],"mangere-mountain-view":[650,36,430,695,"https://suburbs.amit.marketing/suburbs/mangere-mountain-view","Mangere Mountain View"],"manly":[665,36,603,797,"https://suburbs.amit.marketing/suburbs/manly","Manly"],"manukau":[495,54,443,550,"https://suburbs.amit.marketing/suburbs/manukau","Manukau"],"manurewa":[633,114,568,706,"https://suburbs.amit.marketing/suburbs/manurewa","Manurewa"],"maraetai":[720,15,625,793,"https://suburbs.amit.marketing/suburbs/maraetai","Maraetai"],"massey":[628,99,563,696,"https://suburbs.amit.marketing/suburbs/massey","Massey"],"massey-road":[586,90,499,630,"https://suburbs.amit.marketing/suburbs/massey-road","Massey Road"],"massey-royal-road":[640,27,605,720,"https://suburbs.amit.marketing/suburbs/massey-royal-road","Massey Royal Road"],"maungawhau":[790,27,488,885,"https://suburbs.amit.marketing/suburbs/maungawhau","Maungawhau"],"mclaren-park":[650,30,590,690,"https://suburbs.amit.marketing/suburbs/mclaren-park","McLaren Park"],"meadowbank":[682,57,581,849,"https://suburbs.amit.marketing/suburbs/meadowbank","Meadowbank"],"mellons-bay":[680,24,600,940,"https://suburbs.amit.marketing/suburbs/mellons-bay","Mellons Bay"],"milford":[798,60,645,1086,"https://suburbs.amit.marketing/suburbs/milford","Milford"],"millwater":[886,48,768,949,"https://suburbs.amit.marketing/suburbs/millwater","Millwater"],"mission-bay":[800,63,615,998,"https://suburbs.amit.marketing/suburbs/mission-bay","Mission Bay"],"mission-heights":[711,42,535,791,"https://suburbs.amit.marketing/suburbs/mission-heights","Mission Heights"],"morningside":[600,45,480,695,"https://suburbs.amit.marketing/suburbs/morningside","Morningside"],"mount-albert":[589,126,377,725,"https://suburbs.amit.marketing/suburbs/mount-albert","Mount Albert"],"mount-eden":[628,216,537,739,"https://suburbs.amit.marketing/suburbs/mount-eden","Mount Eden"],"mount-roskill":[763,87,642,860,"https://suburbs.amit.marketing/suburbs/mount-roskill","Mount Roskill"],"mount-roskill-white-swan":[700,30,650,750,"https://suburbs.amit.marketing/suburbs/mount-roskill-white-swan","Mount Roskill White Swan"],"mount-st-john":[580,54,460,833,"https://suburbs.amit.marketing/suburbs/mount-st-john","Mount St John"],"mount-wellington":[649,330,582,735,"https://suburbs.amit.marketing/suburbs/mount-wellington","Mount Wellington"],"mount-wellington-ferndale":[650,45,573,748,"https://suburbs.amit.marketing/suburbs/mount-wellington-ferndale","Mount Wellington Ferndale"],"murrays-bay":[859,33,653,1103,"https://suburbs.amit.marketing/suburbs/murrays-bay","Murrays Bay"],"narrow-neck":[800,27,529,926,"https://suburbs.amit.marketing/suburbs/narrow-neck","Narrow Neck"],"new-lynn":[611,177,542,688,"https://suburbs.amit.marketing/suburbs/new-lynn","New Lynn"],"new-lynn-seabrook":[650,21,528,680,"https://suburbs.amit.marketing/suburbs/new-lynn-seabrook","New Lynn Seabrook"],"new-windsor":[650,69,522,744,"https://suburbs.amit.marketing/suburbs/new-windsor","New Windsor"],"newmarket":[620,75,550,758,"https://suburbs.amit.marketing/suburbs/newmarket","Newmarket"],"northcote":[645,57,572,784,"https://suburbs.amit.marketing/suburbs/northcote","Northcote"],"northcote-point":[780,15,608,893,"https://suburbs.amit.marketing/suburbs/northcote-point","Northcote Point"],"northcote-tuff-crater":[625,24,500,790,"https://suburbs.amit.marketing/suburbs/northcote-tuff-crater","Northcote Tuff Crater"],"northcross":[780,21,650,848,"https://suburbs.amit.marketing/suburbs/northcross","Northcross"],"northpark":[776,33,735,861,"https://suburbs.amit.marketing/suburbs/northpark","Northpark"],"one-tree-hill":[750,54,585,850,"https://suburbs.amit.marketing/suburbs/one-tree-hill","One Tree Hill"],"onehunga":[611,144,522,691,"https://suburbs.amit.marketing/suburbs/onehunga","Onehunga"],"opaheke":[615,24,595,705,"https://suburbs.amit.marketing/suburbs/opaheke","Opaheke"],"orakei":[913,42,707,1107,"https://suburbs.amit.marketing/suburbs/orakei","Orakei"],"oranga":[670,24,603,745,"https://suburbs.amit.marketing/suburbs/oranga","Oranga"],"orewa":[726,93,608,837,"https://suburbs.amit.marketing/suburbs/orewa","Orewa"],"ormiston":[639,144,563,830,"https://suburbs.amit.marketing/suburbs/ormiston","Ormiston"],"ostend":[730,15,538,795,"https://suburbs.amit.marketing/suburbs/ostend","Ostend"],"otahuhu":[466,201,381,608,"https://suburbs.amit.marketing/suburbs/otahuhu","Otahuhu"],"otara":[619,45,543,739,"https://suburbs.amit.marketing/suburbs/otara","Otara"],"oteha":[722,27,692,761,"https://suburbs.amit.marketing/suburbs/oteha","Oteha"],"owairaka":[637,66,565,736,"https://suburbs.amit.marketing/suburbs/owairaka","Owairaka"],"pahurehure":[650,18,600,688,"https://suburbs.amit.marketing/suburbs/pahurehure","Pahurehure"],"pakuranga":[675,84,624,771,"https://suburbs.amit.marketing/suburbs/pakuranga","Pakuranga"],"pakuranga-heights":[684,66,614,753,"https://suburbs.amit.marketing/suburbs/pakuranga-heights","Pakuranga Heights"],"panmure":[393,159,349,597,"https://suburbs.amit.marketing/suburbs/panmure","Panmure"],"papakura":[598,177,506,655,"https://suburbs.amit.marketing/suburbs/papakura","Papakura"],"papakura-kelvin":[635,33,600,715,"https://suburbs.amit.marketing/suburbs/papakura-kelvin","Papakura Kelvin"],"papakura-massey-park":[665,33,630,713,"https://suburbs.amit.marketing/suburbs/papakura-massey-park","Papakura Massey Park"],"papatoetoe":[608,279,519,692,"https://suburbs.amit.marketing/suburbs/papatoetoe","Papatoetoe"],"parnell":[749,132,577,933,"https://suburbs.amit.marketing/suburbs/parnell","Parnell"],"pinehill":[890,30,710,950,"https://suburbs.amit.marketing/suburbs/pinehill","Pinehill"],"point-chevalier":[716,51,525,924,"https://suburbs.amit.marketing/suburbs/point-chevalier","Point Chevalier"],"point-england":[585,36,209,650,"https://suburbs.amit.marketing/suburbs/point-england","Point England"],"ponsonby":[892,30,595,1091,"https://suburbs.amit.marketing/suburbs/ponsonby","Ponsonby"],"puhinui":[636,75,567,724,"https://suburbs.amit.marketing/suburbs/puhinui","Puhinui"],"pukekohe":[578,105,533,645,"https://suburbs.amit.marketing/suburbs/pukekohe","Pukekohe"],"quay-street-customs-street":[670,72,535,768,"https://suburbs.amit.marketing/suburbs/quay-street-customs-street","Quay Street-Customs Street"],"queen-street":[464,270,389,585,"https://suburbs.amit.marketing/suburbs/queen-street","Queen Street"],"randwick-park":[674,27,607,709,"https://suburbs.amit.marketing/suburbs/randwick-park","Randwick Park"],"ranui":[628,42,569,711,"https://suburbs.amit.marketing/suburbs/ranui","Ranui"],"ranui-domain":[585,36,515,630,"https://suburbs.amit.marketing/suburbs/ranui-domain","Ranui Domain"],"red-beach":[780,18,645,955,"https://suburbs.amit.marketing/suburbs/red-beach","Red Beach"],"redcastle":[770,15,680,805,"https://suburbs.amit.marketing/suburbs/redcastle","Redcastle"],"remuera":[946,108,781,1279,"https://suburbs.amit.marketing/suburbs/remuera","Remuera"],"remuera-abbotts-park":[853,33,671,985,"https://suburbs.amit.marketing/suburbs/remuera-abbotts-park","Remuera Abbotts Park"],"remuera-waiata":[825,18,643,1070,"https://suburbs.amit.marketing/suburbs/remuera-waiata","Remuera Waiata"],"remuera-waiatarua":[850,27,695,1000,"https://suburbs.amit.marketing/suburbs/remuera-waiatarua","Remuera Waiatarua"],"remuera-waitaramoa":[993,21,738,1313,"https://suburbs.amit.marketing/suburbs/remuera-waitaramoa","Remuera Waitaramoa"],"riverhead":[735,18,550,878,"https://suburbs.amit.marketing/suburbs/riverhead","Riverhead"],"rooseville-park":[620,27,550,650,"https://suburbs.amit.marketing/suburbs/rooseville-park","Rooseville Park"],"rosehill":[660,27,589,690,"https://suburbs.amit.marketing/suburbs/rosehill","Rosehill"],"rothesay-bay":[795,18,675,900,"https://suburbs.amit.marketing/suburbs/rothesay-bay","Rothesay Bay"],"rowandale":[639,39,590,708,"https://suburbs.amit.marketing/suburbs/rowandale","Rowandale"],"royal-heights":[672,48,569,707,"https://suburbs.amit.marketing/suburbs/royal-heights","Royal Heights"],"royal-oak":[616,63,544,787,"https://suburbs.amit.marketing/suburbs/royal-oak","Royal Oak"],"saint-heliers":[936,63,706,1088,"https://suburbs.amit.marketing/suburbs/saint-heliers","Saint Heliers"],"saint-johns":[684,63,585,762,"https://suburbs.amit.marketing/suburbs/saint-johns","Saint Johns"],"saint-marys-bay":[720,27,543,1094,"https://suburbs.amit.marketing/suburbs/saint-marys-bay","Saint Marys Bay"],"sandringham":[623,120,544,768,"https://suburbs.amit.marketing/suburbs/sandringham","Sandringham"],"schnapper-rock":[680,39,565,1100,"https://suburbs.amit.marketing/suburbs/schnapper-rock","Schnapper Rock"],"shortland-street":[470,141,420,640,"https://suburbs.amit.marketing/suburbs/shortland-street","Shortland Street"],"silverdale":[788,21,707,858,"https://suburbs.amit.marketing/suburbs/silverdale","Silverdale"],"snells-beach":[588,27,541,695,"https://suburbs.amit.marketing/suburbs/snells-beach","Snells Beach"],"somerville":[810,21,715,850,"https://suburbs.amit.marketing/suburbs/somerville","Somerville"],"st-lukes":[675,39,640,750,"https://suburbs.amit.marketing/suburbs/st-lukes","St Lukes"],"stanmore-bay":[647,42,593,688,"https://suburbs.amit.marketing/suburbs/stanmore-bay","Stanmore Bay"],"stonefields":[840,39,729,1039,"https://suburbs.amit.marketing/suburbs/stonefields","Stonefields"],"summerland":[710,18,624,800,"https://suburbs.amit.marketing/suburbs/summerland","Summerland"],"sunkist-bay":[650,21,550,750,"https://suburbs.amit.marketing/suburbs/sunkist-bay","Sunkist Bay"],"sunnyhills":[750,24,685,840,"https://suburbs.amit.marketing/suburbs/sunnyhills","Sunnyhills"],"sunnyhills-west-pakuranga":[753,21,673,891,"https://suburbs.amit.marketing/suburbs/sunnyhills-west-pakuranga","Sunnyhills West-Pakuranga"],"sunnynook":[709,57,621,778,"https://suburbs.amit.marketing/suburbs/sunnynook","Sunnynook"],"sunnyvale":[598,63,214,666,"https://suburbs.amit.marketing/suburbs/sunnyvale","Sunnyvale"],"sunnyvale-west-parrs-park":[600,15,590,660,"https://suburbs.amit.marketing/suburbs/sunnyvale-west-parrs-park","Sunnyvale West-Parrs Park"],"sutton-park":[595,18,488,678,"https://suburbs.amit.marketing/suburbs/sutton-park","Sutton Park"],"swanson":[608,21,163,749,"https://suburbs.amit.marketing/suburbs/swanson","Swanson"],"symonds-street":[463,798,409,525,"https://suburbs.amit.marketing/suburbs/symonds-street","Symonds Street"],"takanini":[667,183,576,728,"https://suburbs.amit.marketing/suburbs/takanini","Takanini"],"takapuna":[715,111,592,968,"https://suburbs.amit.marketing/suburbs/takapuna","Takapuna"],"tamakae":[630,21,580,680,"https://suburbs.amit.marketing/suburbs/tamakae","Tamakae"],"tamaki":[610,42,265,684,"https://suburbs.amit.marketing/suburbs/tamaki","Tamaki"],"te-atatu-peninsula":[626,144,582,705,"https://suburbs.amit.marketing/suburbs/te-atatu-peninsula","Te Atatu Peninsula"],"te-atatu-south-central":[620,42,578,690,"https://suburbs.amit.marketing/suburbs/te-atatu-south-central","Te Atatu South-Central"],"te-atatu-south-edmonton":[598,30,530,658,"https://suburbs.amit.marketing/suburbs/te-atatu-south-edmonton","Te Atatu South-Edmonton"],"te-atatu-south-mcleod":[595,105,544,670,"https://suburbs.amit.marketing/suburbs/te-atatu-south-mcleod","Te Atatu South-McLeod"],"te-papapa":[600,18,535,680,"https://suburbs.amit.marketing/suburbs/te-papapa","Te Papapa"],"te-puru":[780,39,610,900,"https://suburbs.amit.marketing/suburbs/te-puru","Te Puru"],"the-strand":[399,123,370,545,"https://suburbs.amit.marketing/suburbs/the-strand","The Strand"],"three-kings":[606,54,403,767,"https://suburbs.amit.marketing/suburbs/three-kings","Three Kings"],"torbay":[620,27,465,805,"https://suburbs.amit.marketing/suburbs/torbay","Torbay"],"totara-heights":[730,27,690,800,"https://suburbs.amit.marketing/suburbs/totara-heights","Totara Heights"],"totara-vale":[694,51,623,758,"https://suburbs.amit.marketing/suburbs/totara-vale","Totara Vale"],"turanga":[950,15,685,1345,"https://suburbs.amit.marketing/suburbs/turanga","Turanga"],"unsworth-heights":[539,51,451,733,"https://suburbs.amit.marketing/suburbs/unsworth-heights","Unsworth Heights"],"victoria-park":[515,189,440,600,"https://suburbs.amit.marketing/suburbs/victoria-park","Victoria Park"],"waiake":[778,24,623,835,"https://suburbs.amit.marketing/suburbs/waiake","Waiake"],"waikowhai":[700,36,574,885,"https://suburbs.amit.marketing/suburbs/waikowhai","Waikowhai"],"waiuku":[635,24,591,661,"https://suburbs.amit.marketing/suburbs/waiuku","Waiuku"],"warkworth":[708,42,637,768,"https://suburbs.amit.marketing/suburbs/warkworth","Warkworth"],"waterview":[655,45,543,750,"https://suburbs.amit.marketing/suburbs/waterview","Waterview"],"wattle-downs":[655,45,607,755,"https://suburbs.amit.marketing/suburbs/wattle-downs","Wattle Downs"],"wellsford":[540,15,530,653,"https://suburbs.amit.marketing/suburbs/wellsford","Wellsford"],"wesley":[683,39,609,769,"https://suburbs.amit.marketing/suburbs/wesley","Wesley"],"west-harbour":[695,48,648,783,"https://suburbs.amit.marketing/suburbs/west-harbour","West Harbour"],"west-harbour-clearwater-cove":[790,21,650,900,"https://suburbs.amit.marketing/suburbs/west-harbour-clearwater-cove","West Harbour Clearwater Cove"],"western-heights":[795,15,623,910,"https://suburbs.amit.marketing/suburbs/western-heights","Western Heights"],"westgate":[650,45,650,696,"https://suburbs.amit.marketing/suburbs/westgate","Westgate"],"westlake":[745,33,605,845,"https://suburbs.amit.marketing/suburbs/westlake","Westlake"],"westmere-south-western-springs":[950,24,869,1165,"https://suburbs.amit.marketing/suburbs/westmere-south-western-springs","Westmere South-Western Springs"],"weymouth":[652,75,440,710,"https://suburbs.amit.marketing/suburbs/weymouth","Weymouth"],"whangaparoa":[710,30,650,710,"https://suburbs.amit.marketing/suburbs/whangaparoa","Whangaparoa"],"whenuapai":[700,60,650,800,"https://suburbs.amit.marketing/suburbs/whenuapai","Whenuapai"],"windsor-park":[800,15,735,970,"https://suburbs.amit.marketing/suburbs/windsor-park","Windsor Park"],"wiri":[549,81,504,632,"https://suburbs.amit.marketing/suburbs/wiri","Wiri"],"wynyard-viaduct":[810,54,614,1100,"https://suburbs.amit.marketing/suburbs/wynyard-viaduct","Wynyard-Viaduct"]}'>
+            <noscript><p><strong>This calculator needs JavaScript.</strong> The arithmetic is: one-off vacancy saving = weeks avoided × the new weekly rent. Net cost to recover = repaint cost − that saving. Payback in weeks = net cost ÷ the weekly rent change. And the break-even figure = net cost ÷ your chosen horizon in weeks. A worked example is printed below the form, and the full suburb rent table is at <a href="/suburbs">the suburb index</a>.</p></noscript>
+            <div class="calc-grid">
+              <div class="field" style="grid-column:1 / -1;">
+                <label for="lr-suburb">Suburb</label>
+                <select id="lr-suburb" autocomplete="off" aria-describedby="lr-suburb-note">
+                  <option value="albany">Albany — $715/wk · Upper Harbour</option>
+                  <option value="albany-heights">Albany Heights — $650/wk · Upper Harbour</option>
+                  <option value="alfriston">Alfriston — $450/wk · Manurewa</option>
+                  <option value="anselmi-ridge">Anselmi Ridge — $640/wk · Franklin</option>
+                  <option value="anzac-avenue">Anzac Avenue — $500/wk · Waitematā</option>
+                  <option value="aorere">Aorere — $618/wk · Māngere-Ōtāhuhu</option>
+                  <option value="auckland-university">Auckland-University — $466/wk · Waitematā</option>
+                  <option value="avondale">Avondale — $636/wk · Whau</option>
+                  <option value="avondale-rosebank">Avondale Rosebank — $665/wk · Whau</option>
+                  <option value="awaruku">Awaruku — $780/wk · Hibiscus and Bays</option>
+                  <option value="balmoral">Balmoral — $638/wk · Albert-Eden</option>
+                  <option value="baverstock">Baverstock — $830/wk · Howick</option>
+                  <option value="bayview">Bayview — $665/wk · Kaipātiki</option>
+                  <option value="beach-haven">Beach Haven — $661/wk · Kaipātiki</option>
+                  <option value="belmont">Belmont — $830/wk · Devonport-Takapuna</option>
+                  <option value="birkdale">Birkdale — $667/wk · Kaipātiki</option>
+                  <option value="birkenhead">Birkenhead — $717/wk · Kaipātiki</option>
+                  <option value="blockhouse-bay">Blockhouse Bay — $694/wk · Whau</option>
+                  <option value="botany">Botany — $818/wk · Howick</option>
+                  <option value="botany-downs">Botany Downs — $744/wk · Howick</option>
+                  <option value="browns-bay">Browns Bay — $753/wk · Hibiscus and Bays</option>
+                  <option value="bucklands-beach">Bucklands Beach — $746/wk · Howick</option>
+                  <option value="burbank">Burbank — $688/wk · Manurewa</option>
+                  <option value="campbells-bay">Campbells Bay — $955/wk · Hibiscus and Bays</option>
+                  <option value="cape-hill">Cape Hill — $735/wk · Franklin</option>
+                  <option value="castor-bay">Castor Bay — $920/wk · Devonport-Takapuna</option>
+                  <option value="chapel-downs">Chapel Downs — $720/wk · Howick</option>
+                  <option value="clendon-park">Clendon Park — $641/wk · Manurewa</option>
+                  <option value="clover-park">Clover Park — $668/wk · Ōtara-Papatoetoe</option>
+                  <option value="cloverlea">Cloverlea — $625/wk · Franklin</option>
+                  <option value="conifer-grove">Conifer Grove — $686/wk · Papakura</option>
+                  <option value="dairy-flat">Dairy Flat — $820/wk · Rodney</option>
+                  <option value="dannemora">Dannemora — $861/wk · Howick</option>
+                  <option value="devonport">Devonport — $695/wk · Devonport-Takapuna</option>
+                  <option value="dingwall">Dingwall — $655/wk · Ōtara-Papatoetoe</option>
+                  <option value="donegal-park">Donegal Park — $620/wk · Howick</option>
+                  <option value="drury">Drury — $700/wk · Franklin</option>
+                  <option value="drury-rural">Drury Rural — $725/wk · Franklin</option>
+                  <option value="eden-park">Eden Park — $730/wk · Albert-Eden</option>
+                  <option value="eden-terrace">Eden Terrace — $590/wk · Albert-Eden</option>
+                  <option value="eden-valley">Eden Valley — $528/wk · Albert-Eden</option>
+                  <option value="ellerslie">Ellerslie — $697/wk · Maungakiekie-Tāmaki</option>
+                  <option value="epsom">Epsom — $508/wk · Albert-Eden</option>
+                  <option value="epsom-central-north">Epsom Central-North — $838/wk · Albert-Eden</option>
+                  <option value="epsom-central-south">Epsom Central-South — $813/wk · Albert-Eden</option>
+                  <option value="fairview-heights">Fairview Heights — $873/wk · Upper Harbour</option>
+                  <option value="farm-cove">Farm Cove — $825/wk · Howick</option>
+                  <option value="favona">Favona — $621/wk · Māngere-Ōtāhuhu</option>
+                  <option value="ferguson">Ferguson — $635/wk · Ōtara-Papatoetoe</option>
+                  <option value="forrest-hill">Forrest Hill — $754/wk · Devonport-Takapuna</option>
+                  <option value="freemans-bay">Freemans Bay — $750/wk · Waitematā</option>
+                  <option value="fruitvale">Fruitvale — $625/wk · Whau</option>
+                  <option value="glamorgan">Glamorgan — $715/wk · Hibiscus and Bays</option>
+                  <option value="glen-eden">Glen Eden — $604/wk · Waitākere Ranges</option>
+                  <option value="glen-eden-rosier">Glen Eden Rosier — $650/wk · Waitākere Ranges</option>
+                  <option value="glen-eden-woodglen">Glen Eden Woodglen — $630/wk · Waitākere Ranges</option>
+                  <option value="glen-innes">Glen Innes — $678/wk · Maungakiekie-Tāmaki</option>
+                  <option value="glen-innes-east-wai-o-taiki-bay">Glen Innes East-Wai O Taiki Bay — $680/wk · Maungakiekie-Tāmaki</option>
+                  <option value="glenavon">Glenavon — $650/wk · Whau</option>
+                  <option value="glendene">Glendene — $647/wk · Henderson-Massey</option>
+                  <option value="glendowie">Glendowie — $967/wk · Ōrākei</option>
+                  <option value="glenfield">Glenfield — $680/wk · Kaipātiki</option>
+                  <option value="goodwood-heights">Goodwood Heights — $700/wk · Manurewa</option>
+                  <option value="grafton">Grafton — $295/wk · Waitematā</option>
+                  <option value="grange">Grange — $665/wk · Ōtara-Papatoetoe</option>
+                  <option value="greenhithe">Greenhithe — $833/wk · Upper Harbour</option>
+                  <option value="greenlane">Greenlane — $772/wk · Albert-Eden</option>
+                  <option value="grey-lynn" selected>Grey Lynn — $726/wk · Waitematā</option>
+                  <option value="gulf-harbour">Gulf Harbour — $786/wk · Hibiscus and Bays</option>
+                  <option value="half-moon-bay">Half Moon Bay — $711/wk · Howick</option>
+                  <option value="hamilton-estate">Hamilton Estate — $550/wk · Franklin</option>
+                  <option value="harania">Harania — $633/wk · Māngere-Ōtāhuhu</option>
+                  <option value="hauraki">Hauraki — $750/wk · Devonport-Takapuna</option>
+                  <option value="helensville">Helensville — $630/wk · Rodney</option>
+                  <option value="henderson">Henderson — $572/wk · Henderson-Massey</option>
+                  <option value="henderson-larnoch">Henderson Larnoch — $645/wk · Henderson-Massey</option>
+                  <option value="henderson-lincoln">Henderson Lincoln — $632/wk · Henderson-Massey</option>
+                  <option value="herne-bay">Herne Bay — $755/wk · Waitematā</option>
+                  <option value="highland-park">Highland Park — $670/wk · Howick</option>
+                  <option value="hillcrest">Hillcrest — $687/wk · Kaipātiki</option>
+                  <option value="hillpark">Hillpark — $677/wk · Manurewa</option>
+                  <option value="hillsborough">Hillsborough — $730/wk · Puketāpapa</option>
+                  <option value="hilltop">Hilltop — $745/wk · Howick</option>
+                  <option value="hingaia">Hingaia — $900/wk · Papakura</option>
+                  <option value="hobson-ridge">Hobson Ridge — $468/wk · Waitematā</option>
+                  <option value="hobsonville-point">Hobsonville Point — $670/wk · Upper Harbour</option>
+                  <option value="homai">Homai — $633/wk · Manurewa</option>
+                  <option value="howick">Howick — $677/wk · Howick</option>
+                  <option value="huntington-park">Huntington Park — $660/wk · Howick</option>
+                  <option value="karaka-lakes">Karaka Lakes — $820/wk · Papakura</option>
+                  <option value="karangahape">Karangahape — $525/wk · Waitematā</option>
+                  <option value="kelston">Kelston — $619/wk · Whau</option>
+                  <option value="kingseat-karaka">Kingseat-Karaka — $750/wk · Franklin</option>
+                  <option value="kingsland">Kingsland — $665/wk · Albert-Eden</option>
+                  <option value="kohimarama">Kohimarama — $850/wk · Ōrākei</option>
+                  <option value="konini">Konini — $665/wk · Waitākere Ranges</option>
+                  <option value="kumeu-rural">Kumeu Rural — $650/wk · Rodney</option>
+                  <option value="kumeu-huapai">Kumeu-Huapai — $760/wk · Rodney</option>
+                  <option value="leabank">Leabank — $630/wk · Manurewa</option>
+                  <option value="long-bay">Long Bay — $840/wk · Hibiscus and Bays</option>
+                  <option value="lynfield">Lynfield — $656/wk · Puketāpapa</option>
+                  <option value="mairangi-bay">Mairangi Bay — $797/wk · Hibiscus and Bays</option>
+                  <option value="mangere">Mangere — $662/wk · Māngere-Ōtāhuhu</option>
+                  <option value="mangere-bridge">Mangere Bridge — $695/wk · Māngere-Ōtāhuhu</option>
+                  <option value="mangere-mascot">Mangere Mascot — $580/wk · Māngere-Ōtāhuhu</option>
+                  <option value="mangere-mountain-view">Mangere Mountain View — $650/wk · Māngere-Ōtāhuhu</option>
+                  <option value="manly">Manly — $665/wk · Hibiscus and Bays</option>
+                  <option value="manukau">Manukau — $495/wk · Ōtara-Papatoetoe</option>
+                  <option value="manurewa">Manurewa — $633/wk · Manurewa</option>
+                  <option value="maraetai">Maraetai — $720/wk · Franklin</option>
+                  <option value="massey">Massey — $628/wk · Henderson-Massey</option>
+                  <option value="massey-road">Massey Road — $586/wk · Māngere-Ōtāhuhu</option>
+                  <option value="massey-royal-road">Massey Royal Road — $640/wk · Henderson-Massey</option>
+                  <option value="maungawhau">Maungawhau — $790/wk · Albert-Eden</option>
+                  <option value="mclaren-park">McLaren Park — $650/wk · Henderson-Massey</option>
+                  <option value="meadowbank">Meadowbank — $682/wk · Ōrākei</option>
+                  <option value="mellons-bay">Mellons Bay — $680/wk · Howick</option>
+                  <option value="milford">Milford — $798/wk · Devonport-Takapuna</option>
+                  <option value="millwater">Millwater — $886/wk · Hibiscus and Bays</option>
+                  <option value="mission-bay">Mission Bay — $800/wk · Ōrākei</option>
+                  <option value="mission-heights">Mission Heights — $711/wk · Howick</option>
+                  <option value="morningside">Morningside — $600/wk · Albert-Eden</option>
+                  <option value="mount-albert">Mount Albert — $589/wk · Albert-Eden</option>
+                  <option value="mount-eden">Mount Eden — $628/wk · Albert-Eden</option>
+                  <option value="mount-roskill">Mount Roskill — $763/wk · Puketāpapa</option>
+                  <option value="mount-roskill-white-swan">Mount Roskill White Swan — $700/wk · Puketāpapa</option>
+                  <option value="mount-st-john">Mount St John — $580/wk · Albert-Eden</option>
+                  <option value="mount-wellington">Mount Wellington — $649/wk · Maungakiekie-Tāmaki</option>
+                  <option value="mount-wellington-ferndale">Mount Wellington Ferndale — $650/wk · Maungakiekie-Tāmaki</option>
+                  <option value="murrays-bay">Murrays Bay — $859/wk · Hibiscus and Bays</option>
+                  <option value="narrow-neck">Narrow Neck — $800/wk · Devonport-Takapuna</option>
+                  <option value="new-lynn">New Lynn — $611/wk · Whau</option>
+                  <option value="new-lynn-seabrook">New Lynn Seabrook — $650/wk · Whau</option>
+                  <option value="new-windsor">New Windsor — $650/wk · Whau</option>
+                  <option value="newmarket">Newmarket — $620/wk · Waitematā</option>
+                  <option value="northcote">Northcote — $645/wk · Kaipātiki</option>
+                  <option value="northcote-point">Northcote Point — $780/wk · Kaipātiki</option>
+                  <option value="northcote-tuff-crater">Northcote Tuff Crater — $625/wk · Kaipātiki</option>
+                  <option value="northcross">Northcross — $780/wk · Hibiscus and Bays</option>
+                  <option value="northpark">Northpark — $776/wk · Howick</option>
+                  <option value="one-tree-hill">One Tree Hill — $750/wk · Maungakiekie-Tāmaki</option>
+                  <option value="onehunga">Onehunga — $611/wk · Maungakiekie-Tāmaki</option>
+                  <option value="opaheke">Opaheke — $615/wk · Papakura</option>
+                  <option value="orakei">Orakei — $913/wk · Ōrākei</option>
+                  <option value="oranga">Oranga — $670/wk · Maungakiekie-Tāmaki</option>
+                  <option value="orewa">Orewa — $726/wk · Hibiscus and Bays</option>
+                  <option value="ormiston">Ormiston — $639/wk · Howick</option>
+                  <option value="ostend">Ostend — $730/wk · Waiheke</option>
+                  <option value="otahuhu">Otahuhu — $466/wk · Māngere-Ōtāhuhu</option>
+                  <option value="otara">Otara — $619/wk · Ōtara-Papatoetoe</option>
+                  <option value="oteha">Oteha — $722/wk · Upper Harbour</option>
+                  <option value="owairaka">Owairaka — $637/wk · Albert-Eden</option>
+                  <option value="pahurehure">Pahurehure — $650/wk · Papakura</option>
+                  <option value="pakuranga">Pakuranga — $675/wk · Howick</option>
+                  <option value="pakuranga-heights">Pakuranga Heights — $684/wk · Howick</option>
+                  <option value="panmure">Panmure — $393/wk · Maungakiekie-Tāmaki</option>
+                  <option value="papakura">Papakura — $598/wk · Papakura</option>
+                  <option value="papakura-kelvin">Papakura Kelvin — $635/wk · Papakura</option>
+                  <option value="papakura-massey-park">Papakura Massey Park — $665/wk · Papakura</option>
+                  <option value="papatoetoe">Papatoetoe — $608/wk · Ōtara-Papatoetoe</option>
+                  <option value="parnell">Parnell — $749/wk · Waitematā</option>
+                  <option value="pinehill">Pinehill — $890/wk · Upper Harbour</option>
+                  <option value="point-chevalier">Point Chevalier — $716/wk · Albert-Eden</option>
+                  <option value="point-england">Point England — $585/wk · Maungakiekie-Tāmaki</option>
+                  <option value="ponsonby">Ponsonby — $892/wk · Waitematā</option>
+                  <option value="puhinui">Puhinui — $636/wk · Ōtara-Papatoetoe</option>
+                  <option value="pukekohe">Pukekohe — $578/wk · Franklin</option>
+                  <option value="quay-street-customs-street">Quay Street-Customs Street — $670/wk · Waitematā</option>
+                  <option value="queen-street">Queen Street — $464/wk · Waitematā</option>
+                  <option value="randwick-park">Randwick Park — $674/wk · Manurewa</option>
+                  <option value="ranui">Ranui — $628/wk · Henderson-Massey</option>
+                  <option value="ranui-domain">Ranui Domain — $585/wk · Henderson-Massey</option>
+                  <option value="red-beach">Red Beach — $780/wk · Hibiscus and Bays</option>
+                  <option value="redcastle">Redcastle — $770/wk · Howick</option>
+                  <option value="remuera">Remuera — $946/wk · Ōrākei</option>
+                  <option value="remuera-abbotts-park">Remuera Abbotts Park — $853/wk · Ōrākei</option>
+                  <option value="remuera-waiata">Remuera Waiata — $825/wk · Ōrākei</option>
+                  <option value="remuera-waiatarua">Remuera Waiatarua — $850/wk · Ōrākei</option>
+                  <option value="remuera-waitaramoa">Remuera Waitaramoa — $993/wk · Ōrākei</option>
+                  <option value="riverhead">Riverhead — $735/wk · Rodney</option>
+                  <option value="rooseville-park">Rooseville Park — $620/wk · Franklin</option>
+                  <option value="rosehill">Rosehill — $660/wk · Papakura</option>
+                  <option value="rothesay-bay">Rothesay Bay — $795/wk · Hibiscus and Bays</option>
+                  <option value="rowandale">Rowandale — $639/wk · Manurewa</option>
+                  <option value="royal-heights">Royal Heights — $672/wk · Henderson-Massey</option>
+                  <option value="royal-oak">Royal Oak — $616/wk · Puketāpapa</option>
+                  <option value="saint-heliers">Saint Heliers — $936/wk · Ōrākei</option>
+                  <option value="saint-johns">Saint Johns — $684/wk · Ōrākei</option>
+                  <option value="saint-marys-bay">Saint Marys Bay — $720/wk · Waitematā</option>
+                  <option value="sandringham">Sandringham — $623/wk · Albert-Eden</option>
+                  <option value="schnapper-rock">Schnapper Rock — $680/wk · Upper Harbour</option>
+                  <option value="shortland-street">Shortland Street — $470/wk · Waitematā</option>
+                  <option value="silverdale">Silverdale — $788/wk · Hibiscus and Bays</option>
+                  <option value="snells-beach">Snells Beach — $588/wk · Rodney</option>
+                  <option value="somerville">Somerville — $810/wk · Howick</option>
+                  <option value="st-lukes">St Lukes — $675/wk · Albert-Eden</option>
+                  <option value="stanmore-bay">Stanmore Bay — $647/wk · Hibiscus and Bays</option>
+                  <option value="stonefields">Stonefields — $840/wk · Ōrākei</option>
+                  <option value="summerland">Summerland — $710/wk · Henderson-Massey</option>
+                  <option value="sunkist-bay">Sunkist Bay — $650/wk · Franklin</option>
+                  <option value="sunnyhills">Sunnyhills — $750/wk · Howick</option>
+                  <option value="sunnyhills-west-pakuranga">Sunnyhills West-Pakuranga — $753/wk · Howick</option>
+                  <option value="sunnynook">Sunnynook — $709/wk · Devonport-Takapuna</option>
+                  <option value="sunnyvale">Sunnyvale — $598/wk · Henderson-Massey</option>
+                  <option value="sunnyvale-west-parrs-park">Sunnyvale West-Parrs Park — $600/wk · Waitākere Ranges</option>
+                  <option value="sutton-park">Sutton Park — $595/wk · Māngere-Ōtāhuhu</option>
+                  <option value="swanson">Swanson — $608/wk · Henderson-Massey</option>
+                  <option value="symonds-street">Symonds Street — $463/wk · Waitematā</option>
+                  <option value="takanini">Takanini — $667/wk · Papakura</option>
+                  <option value="takapuna">Takapuna — $715/wk · Devonport-Takapuna</option>
+                  <option value="tamakae">Tamakae — $630/wk · Franklin</option>
+                  <option value="tamaki">Tamaki — $610/wk · Maungakiekie-Tāmaki</option>
+                  <option value="te-atatu-peninsula">Te Atatu Peninsula — $626/wk · Henderson-Massey</option>
+                  <option value="te-atatu-south-central">Te Atatu South-Central — $620/wk · Henderson-Massey</option>
+                  <option value="te-atatu-south-edmonton">Te Atatu South-Edmonton — $598/wk · Henderson-Massey</option>
+                  <option value="te-atatu-south-mcleod">Te Atatu South-McLeod — $595/wk · Henderson-Massey</option>
+                  <option value="te-papapa">Te Papapa — $600/wk · Maungakiekie-Tāmaki</option>
+                  <option value="te-puru">Te Puru — $780/wk · Franklin</option>
+                  <option value="the-strand">The Strand — $399/wk · Waitematā</option>
+                  <option value="three-kings">Three Kings — $606/wk · Puketāpapa</option>
+                  <option value="torbay">Torbay — $620/wk · Hibiscus and Bays</option>
+                  <option value="totara-heights">Totara Heights — $730/wk · Manurewa</option>
+                  <option value="totara-vale">Totara Vale — $694/wk · Kaipātiki</option>
+                  <option value="turanga">Turanga — $950/wk · Franklin</option>
+                  <option value="unsworth-heights">Unsworth Heights — $539/wk · Upper Harbour</option>
+                  <option value="victoria-park">Victoria Park — $515/wk · Waitematā</option>
+                  <option value="waiake">Waiake — $778/wk · Hibiscus and Bays</option>
+                  <option value="waikowhai">Waikowhai — $700/wk · Puketāpapa</option>
+                  <option value="waiuku">Waiuku — $635/wk · Franklin</option>
+                  <option value="warkworth">Warkworth — $708/wk · Rodney</option>
+                  <option value="waterview">Waterview — $655/wk · Albert-Eden</option>
+                  <option value="wattle-downs">Wattle Downs — $655/wk · Manurewa</option>
+                  <option value="wellsford">Wellsford — $540/wk · Rodney</option>
+                  <option value="wesley">Wesley — $683/wk · Puketāpapa</option>
+                  <option value="west-harbour">West Harbour — $695/wk · Henderson-Massey</option>
+                  <option value="west-harbour-clearwater-cove">West Harbour Clearwater Cove — $790/wk · Upper Harbour</option>
+                  <option value="western-heights">Western Heights — $795/wk · Henderson-Massey</option>
+                  <option value="westgate">Westgate — $650/wk · Henderson-Massey</option>
+                  <option value="westlake">Westlake — $745/wk · Devonport-Takapuna</option>
+                  <option value="westmere-south-western-springs">Westmere South-Western Springs — $950/wk · Waitematā</option>
+                  <option value="weymouth">Weymouth — $652/wk · Manurewa</option>
+                  <option value="whangaparoa">Whangaparoa — $710/wk · Hibiscus and Bays</option>
+                  <option value="whenuapai">Whenuapai — $700/wk · Henderson-Massey</option>
+                  <option value="windsor-park">Windsor Park — $800/wk · Upper Harbour</option>
+                  <option value="wiri">Wiri — $549/wk · Manurewa</option>
+                  <option value="wynyard-viaduct">Wynyard-Viaduct — $810/wk · Waitematā</option>
+                </select>
+                <p class="field-note" id="lr-suburb-note">
+                  246 of 246 Auckland suburbs have a published rent median.
+                  Selecting one fills in the weekly rent below, which you can then override with your actual rent.
+                </p>
+              </div>
+              <div class="field">
+  <label for="lr-rent">Current weekly rent <span class="opt">(NZ$ per week)</span></label>
+  <input id="lr-rent" type="number" inputmode="decimal" value="650"
+    min="0" step="5"
+    autocomplete="off" aria-describedby="lr-rent-note">
+  <p class="field-note" id="lr-rent-note">Pre-filled with the suburb median. Use your real figure if you have one.</p>
+</div>
+              <div class="field">
+  <label for="lr-cost">Repaint cost <span class="opt">(NZ$ total)</span></label>
+  <input id="lr-cost" type="number" inputmode="decimal" value="9000"
+    min="0" step="100"
+    autocomplete="off" aria-describedby="lr-cost-note">
+  <p class="field-note" id="lr-cost-note">From a real quote. This site publishes no cost estimate — there is no NZ dataset for it.</p>
+</div>
+              <div class="field">
+  <label for="lr-change">Rent change you expect <span class="opt">(NZ$ per week)</span></label>
+  <input id="lr-change" type="number" inputmode="decimal" value="15"
+    min="0" step="5"
+    autocomplete="off" aria-describedby="lr-change-note">
+  <p class="field-note" id="lr-change-note">A hypothesis, not data. Enter 0 to test the case on vacancy alone.</p>
+</div>
+              <div class="field">
+  <label for="lr-vac">Vacancy weeks avoided <span class="opt">(weeks)</span></label>
+  <input id="lr-vac" type="number" inputmode="decimal" value="1"
+    min="0" step="0.5"
+    autocomplete="off" aria-describedby="lr-vac-note">
+  <p class="field-note" id="lr-vac-note">Be conservative. If it let in three days last time, this is 0.</p>
+</div>
+              <div class="field">
+  <label for="lr-horizon">Horizon to pay for itself <span class="opt">(weeks)</span></label>
+  <input id="lr-horizon" type="number" inputmode="decimal" value="156"
+    min="4" step="52"
+    autocomplete="off" aria-describedby="lr-horizon-note">
+  <p class="field-note" id="lr-horizon-note">156 weeks is 3 years; 260 is 5; 520 is 10.</p>
+</div>
+            </div>
+            <button class="btn btn-primary" type="submit">Calculate</button>
+            <div class="calc-out">
+  <span class="calc-out-value" data-out="value">—</span>
+  <span class="calc-out-label" data-out="label">payback period</span>
+  <span class="calc-out-label" data-out="breakeven"></span><p class="calc-out-label" data-out="link" style="margin-top:var(--s-3);"></p>
+</div>
+<div>
+  <p class="callout-h" style="margin-bottom:var(--s-2);">The working</p>
+  <div class="calc-working" data-out="working" role="status" aria-live="polite" aria-atomic="true"
+    aria-label="Calculation working for landlord repaint return"></div>
+</div>
+          </form>
+        </div>
+        <div class="col-5 stack-6">
+          <aside class="callout" data-tone="note">
+  <p class="callout-h">What this is, and what it is not</p>
+  <p>An estimator that shows its arithmetic, so you can check it and change the assumptions. It is not a quote, and it cannot see your house. Nothing you type is sent anywhere — the calculation runs in your browser, there is no email gate and there is no result held back.</p>
+</aside>
+          <aside class="callout" data-tone="note">
+  <p class="callout-h">The rent figure is sourced. The other two are not.</p>
+  <p><strong>Sourced:</strong> the median weekly rent and the bond count, from MBIE (Tenancy Services) rental bond data for Q1 2026. Auckland-wide median: $622/week across 16,641 bonds.</p><p><strong>Not sourced, and yours to justify:</strong> the repaint cost, the rent change, and the vacancy weeks. Nobody publishes any of those three for New Zealand, and this calculator will not guess them on your behalf.</p>
+</aside>
+          <aside class="callout" data-tone="note">
+  <p class="callout-h">Tax is not modelled</p>
+  <p>Whether a repaint is deductible maintenance or a capitalised improvement changes the real cost materially, and it depends on facts specific to you. That is a question for your accountant and for Inland Revenue’s guidance, not for a calculator.</p>
+</aside>
+        </div>
+      </div>
+  </div>
+</section>
+<section class="section" id="honest">
+  <div class="wrap reveal">
+    <header class="section-head fx-keel">
+      <p class="kicker">The honest caveat</p>
+      <h2 class="display">A repaint does not guarantee a rent increase</h2>
+      <p class="intro">It is worth being blunt about this, because the rest of the internet is not. This tool exists to make the assumption visible, not to validate it.</p>
+    </header>
+    <div class="grid">
+      <div class="col-7"><div class="prose">
+        <p>
+          There is no New Zealand dataset that measures what a repaint does to rent. MBIE’s bond data records what
+          tenancies actually rented for; it does not record why. Nobody publishes a controlled comparison of the same
+          property before and after presentation work, and the confounders would swamp it if they did — the market
+          moves quarter to quarter, listings compete against whatever else is available that week, and condition is
+          only one of several things a tenant is weighing.
+        </p>
+        <p>
+          What can be said with more confidence, and it is the useful part:
+        </p>
+        <ul>
+          <li><strong>Vacancy is measurable and immediate.</strong> An empty week costs a full week’s rent, every
+            time. If a property is showing badly and sitting unlet, work that shortens the vacancy pays back in a
+            way you can verify against your own letting history.</li>
+          <li><strong>Deferred exterior paint compounds.</strong> On timber, paint is weather protection. Leave it
+            long enough and the repaint becomes a repaint plus carpentry, and that curve is steep. Nationally,
+            40% of houses were found to have deteriorating exterior
+            paintwork.</li>
+          <li><strong>Tenant retention has a value you can compute.</strong> A tenant who stays another two years is
+            worth more than a small rent rise, once you count the vacancy, the letting cost and the turnover work.</li>
+          <li><strong>A rent increase is a market outcome, not a renovation output.</strong> You can improve your
+            odds of achieving the top of your suburb’s range. You cannot manufacture a premium above it.</li>
+        </ul>
+        <p>
+          So the sensible way to read the result below is as a threshold. If the break-even rent rise sits
+          comfortably inside the gap between your current rent and the upper quartile for the suburb, the case is
+          plausible. If it sits above the upper quartile, the repaint has to justify itself on protection, vacancy
+          and retention instead — which it very often can.
+        </p>
+      </div></div>
+      <div class="col-5 stack-6"><div class="table-frame">
+  <table class="data">
+    <caption>Auckland-wide context for the numbers you enter</caption>
+    <thead><tr><th scope="col">Measure</th><th scope="col">Value</th></tr></thead>
+    <tbody><tr><th scope="row">Auckland median weekly rent</th><td class="figure">$622</td></tr><tr><th scope="row">Bonds in the period</th><td class="figure">16,641</td></tr><tr><th scope="row">Suburbs with a published median</th><td class="figure">246 of 246</td></tr><tr><th scope="row">Period</th><td class="figure">Q1 2026</td></tr></tbody>
+  </table>
+</div>
+<p class="source-line">A suburb median covers all bedroom counts and dwelling types in that suburb, so read it alongside the bond count — a median over a handful of bonds is noisy.</p>
+<p class="source-line"><a href="https://www.tenancy.govt.nz/about-tenancy-services/data-and-statistics/rental-bond-data/" rel="noopener">MBIE (Tenancy Services) rental bond data</a> · Q1 2026</p>
+      <figure class="plate">
+  <div class="plate-frame r-32" data-plate="PLATE 02" data-spec="Exterior — two adjacent Auckland rental units in one frame, one freshly repainted and one weathered, same profile and orientation" role="img" aria-label="Reserved photograph: Exterior — two adjacent Auckland rental units in one frame, one freshly repainted and one weathered, same profile and orientation"></div>
+  <div class="dim-line" aria-hidden="true"><span class="tick-l"></span><span class="tick-r"></span></div>
+  <div class="drawdown" aria-hidden="true"></div>
+  <div class="plate-meta">
+    <figcaption>The same building, two maintenance decisions.</figcaption>
+    <p class="source-line">Photography commissioned — plate reserved · July 2026</p>
+  </div>
+</figure></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap reveal">
+    <header class="section-head fx-keel">
+      <p class="kicker">Worked by hand</p>
+      <h2 class="display">The same calculation, on paper</h2>
+      
+    </header>
+    <div class="grid">
+        <div class="col-6"><div class="prose">
+          <p>
+            A rental at $650 a week. A $9,000 repaint. You expect $15 a week more, and you think it saves one week of
+            vacancy. Horizon: three years.
+          </p>
+          <ol>
+            <li>New weekly rent: $650 + $15 = <strong>$665</strong></li>
+            <li>Vacancy saving: 1 week × $665 = <strong>$665</strong>, once</li>
+            <li>Net cost to recover: $9,000 − $665 = <strong>$8,335</strong></li>
+            <li>Payback: $8,335 ÷ $15 per week = <strong>556 weeks</strong>, or about 10.7 years</li>
+            <li>To pay for itself in 156 weeks you would need $8,335 ÷ 156 = <strong>$53.43 a week</strong>, which
+              is 8.2% of the current rent</li>
+          </ol>
+          <p>
+            That is a deliberately deflating result, and it is the correct one for those inputs. Change the vacancy
+            saving to three weeks and the picture shifts a long way, which tells you where the real argument lives.
+          </p>
+        </div></div>
+        <div class="col-6"><div class="prose">
+          <h3>How to pressure-test your own inputs</h3>
+          <ul>
+            <li><strong>Rent change.</strong> Compare it against the gap between your rent and your suburb’s upper
+              quartile. If the break-even figure exceeds that gap, it is not achievable through condition alone.</li>
+            <li><strong>Vacancy weeks.</strong> Use your actual letting history, not an optimistic one. Days on
+              market last time, not what you hope for next time.</li>
+            <li><strong>Cost.</strong> From a quote, and check its product allowance with
+              <a href="/tools/paint-quantity">the quantity calculator</a>. If the litres look thin, the price is
+              cheap for a reason.</li>
+            <li><strong>Horizon.</strong> Exterior paint on a well-prepared system lasts years, not weeks, so a
+              three- to ten-year horizon is fair for an exterior. An interior refresh between tenancies is a shorter
+              horizon and a different argument.</li>
+          </ul>
+          <p>
+            One more thing worth checking before you commit: if the property is in a Special Character Area and you
+            are changing the appearance of a street-facing elevation, that is a
+            <a href="/character-areas">consent question</a>. And the substrate decides the specification —
+            <a href="/cladding">start there</a>.
+          </p>
+        </div></div>
+      </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap reveal">
+    <header class="section-head fx-keel">
+      
+      <h2 class="display">Questions people actually ask</h2>
+      
+    </header>
+    <div class="faq-list"><details><summary>Will repainting let me raise the rent?</summary><div class="faq-a"><p>Maybe, and this calculator deliberately refuses to assume it. There is no New Zealand dataset that measures the rent effect of a repaint — MBIE publishes what tenancies actually rent for, not what caused those rents — so any tool that tells you a repaint adds a specific dollar figure has invented it. What rent a property achieves is set by the market at the time it is listed, by its bedroom count, its condition overall, its location and how it compares with what else is available that week. A tired interior can certainly cost you rent and cost you tenants. That is not the same as a fresh one adding a fixed premium.</p></div></details><details><summary>So what is this calculator actually for?</summary><div class="faq-a"><p>Reversing the question. Instead of telling you what a repaint returns, it tells you what a repaint would have to return to pay for itself, and how long that takes. That is a number you can test against your own knowledge of the property and against what comparable listings are achieving. If the break-even rent rise is $12 a week, the case is easy. If it is $95 a week, you have your answer without needing anyone’s opinion.</p></div></details><details><summary>Where does the median rent come from?</summary><div class="faq-a"><p>MBIE (Tenancy Services) rental bond data, for Q1 2026. It is derived from bonds actually lodged with Tenancy Services, so it reflects real tenancies rather than asking prices. Two things to keep in mind: it is a median across all dwelling types and bedroom counts in that suburb, so a three-bedroom house and a one-bedroom unit are in the same figure; and suburbs with a small number of bonds have a noisy median. The bond count is shown next to the figure so you can judge that for yourself.</p></div></details><details><summary>How should I think about the vacancy saving?</summary><div class="faq-a"><p>It is usually the more defensible half of the case. An empty week costs a full week’s rent and it is a real, immediate, measurable loss — where a rent increase is a hypothesis. If a property is genuinely showing poorly and sitting on the market, presentation work that shortens the vacancy pays for itself in a way that is easy to verify. Be conservative about how many weeks you claim, though: if the property let in three days last time, the honest number of weeks avoided is zero.</p></div></details><details><summary>Should I include the repaint as a tax deduction?</summary><div class="faq-a"><p>This calculator deliberately ignores tax, because the treatment depends on facts we cannot see: whether the work is repairs and maintenance or a capital improvement, whether it was done at the time of acquisition, how the property is owned and what your position is. The distinction between deductible maintenance and capitalised improvement is a real one with real consequences, and it is a question for your accountant and for Inland Revenue’s guidance — not for a web page, and certainly not for a painter.</p></div></details><details><summary>Is there a case for repainting that is not about rent at all?</summary><div class="faq-a"><p>Yes, and it is often the stronger one. Exterior paint is the building’s weather protection: on timber it is what stops water getting into the boards, and deferring it turns a repaint into a repaint plus carpentry. Nationally, 40% of houses were found to have deteriorating exterior paintwork, and letting a rental get to that point is the expensive option even if the rent never moves. There is also the healthy homes and general condition obligation on the landlord, which is about the state of the property rather than its rent.</p></div></details><details><summary>Why is there no cost estimate for the repaint itself?</summary><div class="faq-a"><p>Because there is no official New Zealand dataset for what a trade costs, so we would be inventing it. You have to put in your own figure — ideally from a real quote. <a href="/what-it-costs">The full explanation of that gap is here</a>, and <a href="/tools/paint-quantity">the quantity calculator</a> at least lets you check whether the product allowance in a quote is plausible.</p></div></details></div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap reveal">
+    
+    <div class="prose">
+        <h3>Next</h3>
+        <p>
+          <a href="/tools/exterior-surface-area">Size the job</a>, then
+          <a href="/tools/paint-quantity">check the product allowance in a quote</a>. When the job is bigger than
+          paint — a kitchen or a bathroom between tenancies, or a reclad —
+          <a href="https://reno.amit.marketing/">Renovate Auckland</a> covers that side.
+        </p>
+      </div>
+  </div>
+</section>
+</main>
+<nav class="ringbar" aria-label="Related sites"><div class="wrap ringbar-in">
+  <span class="ringbar-h">Also by Amit Sharma</span>
+  <ul><li><a href="https://reno.amit.marketing/">Renovate Auckland</a></li><li><a href="https://scope.amit.marketing/">PropertyScope</a></li><li><a href="https://suburbs.amit.marketing/">SuburbIQ</a></li><li><a href="https://amit.marketing/">Amit Sharma</a></li></ul>
+</div></nav>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/" aria-label="Paintwork Auckland — home" style="max-width:max-content;">
+          <span class="brand-name">Paintwork</span>
+          <span class="brand-locale">Auckland</span>
+        </a>
+        <p style="max-width:42ch;margin-top:var(--s-4);">The Auckland repainting reference — costs, climate windows, cladding systems and character-area rules, with every figure dated and sourced.</p>
+      </div>
+      <div><h4>What it costs</h4><ul><li><a href="/what-it-costs">Auckland repaint costs</a></li><li><a href="/what-it-costs/exterior">Exterior repaint</a></li><li><a href="/what-it-costs/interior">Interior repaint</a></li><li><a href="/what-it-costs/roof">Roof painting</a></li></ul></div>
+      <div><h4>Before you paint</h4><ul><li><a href="/paint-season-auckland">When you can paint</a></li><li><a href="/cladding">Cladding &amp; systems</a></li><li><a href="/character-areas">Special Character Areas</a></li><li><a href="/tools">Calculators</a></li></ul></div>
+      <div><h4>Auckland</h4><ul><li><a href="/suburbs">All 246 suburbs</a></li><li><a href="/guides">Guides</a></li><li><a href="/sources">Sources &amp; method</a></li><li><a href="/credits">Photo credits</a></li><li><a href="/about">Why this site exists</a></li></ul></div>
+      <div><h4>Renovating too?</h4><ul><li><a href="https://reno.amit.marketing/">Renovate Auckland</a></li><li><a href="https://scope.amit.marketing/">PropertyScope — zoning</a></li><li><a href="https://suburbs.amit.marketing/">SuburbIQ — rents</a></li></ul></div>
+    </div>
+    <div class="disclosure" style="margin-block:var(--s-7) 0;">
+      <p>Paintwork Auckland is an independent information site about house painting in Auckland. Figures on this site are ranges drawn from the dated public sources listed on the sources page, not quotes — your price depends on your building, its condition and access. We are not a licensed building practitioner and nothing here is a substitute for a site inspection or, where the work is restricted building work, advice from a licensed practitioner.</p>
+    </div>
+    <div class="footer-studio">
+      <span>Published by <a href="https://amit.marketing/">Amit Sharma</a> · Updated 2026-07-30</span>
+      <span><a href="/sources">Sources &amp; method</a> · <a href="/privacy">Privacy</a> · Tāmaki Makaurau, Aotearoa New Zealand</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var f = document.getElementById('lr');
+  if (!f) return;
+  var DATA = {};
+  try { DATA = JSON.parse(f.getAttribute('data-suburbs') || '{}'); } catch (e) { DATA = {}; }
+
+  var $ = function(id){ return document.getElementById(id); };
+  var out = f.querySelector('[data-out="value"]');
+  var lab = f.querySelector('[data-out="label"]');
+  var be = f.querySelector('[data-out="breakeven"]');
+  var linkEl = f.querySelector('[data-out="link"]');
+  var work = f.querySelector('[data-out="working"]');
+  var subSel = $('lr-suburb');
+  var rentIn = $('lr-rent');
+  var rentTouched = false;
+
+  var PERIOD = "Q1 2026";
+  var SRC = "MBIE (Tenancy Services) rental bond data";
+
+  function money(v){
+    var neg = v < 0;
+    var s = Math.abs(Math.round(v)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '\u2212$' : '$') + s;
+  }
+  function money2(v){
+    return '$' + v.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))(?=.*\.)/g, ',');
+  }
+  function n(id, fb){
+    var v = parseFloat($(id).value);
+    return isFinite(v) ? v : fb;
+  }
+  function row(k, v){ return '<span><b>' + k + '</b> &nbsp; ' + v + '</span>'; }
+  function weeksText(w){
+    if (!isFinite(w)) return 'never, on a rent change of zero';
+    var yrs = w / 52;
+    return Math.round(w).toLocaleString('en-NZ') + ' weeks (' + yrs.toFixed(1) + ' years)';
+  }
+
+  rentIn.addEventListener('input', function(){ rentTouched = true; });
+
+  subSel.addEventListener('change', function(){
+    var d = DATA[subSel.value];
+    if (d) { rentIn.value = d[0]; rentTouched = false; }
+    calc();
+  });
+
+  function calc(){
+    var d = DATA[subSel.value] || null;
+    var median = d ? d[0] : null;
+    var bonds = d ? d[1] : null;
+    var lq = d ? d[2] : null;
+    var uq = d ? d[3] : null;
+    var href = d ? d[4] : null;
+    var name = d ? d[5] : subSel.value;
+
+    var rent = n('lr-rent', median || 0);
+    var cost = Math.max(0, n('lr-cost', 0));
+    var change = n('lr-change', 0);
+    var vac = Math.max(0, n('lr-vac', 0));
+    var horizon = Math.max(1, n('lr-horizon', 156));
+
+    var lines = [];
+    if (median != null) {
+      lines.push(row('Suburb median rent', name + ' \u2014 ' + money(median) + '/week' +
+        (bonds ? ' (n = ' + bonds + ' bonds)' : '') +
+        (lq && uq ? ', quartiles ' + money(lq) + '\u2013' + money(uq) : '') +
+        ' \u00b7 ' + SRC + ', ' + PERIOD));
+    }
+    lines.push(row('Rent used', money(rent) + '/week' + (rentTouched ? ' (your figure)' : ' (the suburb median)')));
+
+    var newRent = rent + change;
+    lines.push(row('Rent change assumed', (change >= 0 ? '+' : '\u2212') + money(Math.abs(change)) + '/week' +
+      (rent > 0 ? ' = ' + (change / rent * 100).toFixed(1) + '% of the current rent' : '') +
+      ' \u2014 your hypothesis, not data'));
+    lines.push(row('New weekly rent', money(rent) + ' + ' + money(change) + ' = ' + money(newRent)));
+
+    var vacSave = vac * newRent;
+    lines.push(row('Vacancy saving', vac + ' week' + (vac === 1 ? '' : 's') + ' \u00d7 ' + money(newRent) + ' = ' + money(vacSave) + ', once only'));
+
+    var net = cost - vacSave;
+    lines.push(row('Repaint cost', money(cost) + ' \u2014 your figure; this site publishes no cost estimate'));
+    lines.push(row('Net to recover', net > 0
+      ? money(cost) + ' \u2212 ' + money(vacSave) + ' = ' + money(net)
+      : money(cost) + ' \u2212 ' + money(vacSave) + ' = nothing left to recover, with ' + money(-net) + ' to spare'));
+
+    var headline, sublabel;
+    if (net <= 0) {
+      headline = 'Immediately';
+      sublabel = 'the vacancy saving alone covers the repaint on these inputs. Check that the vacancy weeks are honest.';
+      lines.push(row('Payback', 'covered by the vacancy saving alone \u2014 0 weeks of rent change needed'));
+    } else if (change > 0) {
+      var wk = net / change;
+      headline = Math.round(wk).toLocaleString('en-NZ') + ' weeks';
+      sublabel = 'to recover ' + money(net) + ' at ' + money(change) + ' a week \u2014 about ' + (wk / 52).toFixed(1) + ' years.';
+      lines.push(row('Payback', money(net) + ' \u00f7 ' + money(change) + '/week = ' + weeksText(wk)));
+    } else {
+      headline = 'Never';
+      sublabel = 'on a rent change of zero, the repaint is not recovered through rent. Judge it on protection, vacancy and retention instead.';
+      lines.push(row('Payback', 'no rent change entered, so nothing is recovered through rent'));
+    }
+
+    var need = net > 0 ? net / horizon : 0;
+    lines.push(row('Break-even', net > 0
+      ? money(net) + ' \u00f7 ' + horizon + ' weeks = ' + money2(need) + '/week' +
+        (rent > 0 ? ' (' + (need / rent * 100).toFixed(1) + '% of the current rent)' : '')
+      : 'not applicable \u2014 the vacancy saving alone already exceeds the cost, so no rent rise is required'));
+    if (uq && rent > 0) {
+      var gap = uq - rent;
+      lines.push(row('Reality check', 'the suburb upper quartile is ' + money(uq) + ', so there is ' +
+        (gap > 0 ? money(gap) + '/week of headroom above your rent' : 'no headroom \u2014 your rent is already at or above the upper quartile') +
+        '. Compare that with the break-even figure.'));
+    }
+    lines.push(row('Not modelled', 'tax treatment, finance cost, and any effect on capital value.'));
+
+    out.textContent = headline;
+    lab.textContent = sublabel;
+    be.innerHTML = net > 0
+      ? '<strong>To pay for itself in ' + horizon + ' weeks</strong> the rent would need to rise ' + money2(need) + ' a week.'
+      : '';
+    linkEl.innerHTML = href
+      ? 'Full rent data for ' + name + ', by bedroom count and dwelling type: <a href="' + href + '">' + name + ' on SuburbIQ</a>.'
+      : '';
+    work.innerHTML = lines.join('');
+  }
+
+  f.addEventListener('submit', function(e){ e.preventDefault(); calc(); });
+  f.addEventListener('input', calc);
+  f.addEventListener('change', calc);
+  (function(){ var d = DATA[subSel.value]; if (d) rentIn.value = d[0]; })();
+  calc();
+})();
+</script>
+<script>
+(function(){
+  var t=document.querySelector('.nav-toggle'), n=document.getElementById('nav');
+  if(t&&n) t.addEventListener('click',function(){
+    var open=n.toggleAttribute('data-open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });
+})();
+</script>
+</body>
+</html>
